@@ -1,4 +1,5 @@
 export default {
+  ...(process.env.STANDALONE === "1" ? { output: "standalone" } : {}),
   trailingSlash: true,
   poweredByHeader: false,
   experimental: { cpus: 4 },

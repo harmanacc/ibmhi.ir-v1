@@ -1,12 +1,14 @@
 import Studio from "./Studio";
-import { pages } from "../content";
+import { sitePages } from "../../lib/store";
 export const metadata = {
   title: "مدیریت ایماژ",
   robots: { index: false, follow: false },
 };
 export default function Admin() {
+  const pages = sitePages();
   const images = new Map<string, string>();
-  for (const p of pages) for (const img of p.images) images.set(img, p.title);
+  for (const p of pages.filter(Boolean))
+    for (const img of p.images) images.set(img, p.title);
   return (
     <Studio
       library={[...images].map(([path, name]) => ({ path, name }))}

@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "description": "Persian website and editorial workspace for Image Brain Institute",
   "scripts": {
-    "test": "node scripts/test.mjs",
+    "test": "node --env-file-if-exists=.env.local scripts/test.mjs",
     "dev": "next dev",
     "build": "next build --webpack",
-    "start": "next start"
+    "start": "next start",
+    "content:import": "node --env-file-if-exists=.env.local scripts/content-import.mjs",
+    "content:submit": "node --env-file-if-exists=.env.local scripts/submit.mjs"
   },
   "repository": {
     "type": "git",

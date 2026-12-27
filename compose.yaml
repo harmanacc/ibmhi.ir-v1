@@ -1,0 +1,17 @@
+services:
+  site:
+    image: imazh:local
+    build: .
+    restart: unless-stopped
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD}
+      SITE_ORIGIN: ${SITE_ORIGIN:?Set SITE_ORIGIN}
+      INGEST_TOKEN: ${INGEST_TOKEN:-}
+      SECURE_COOKIES: ${SECURE_COOKIES:-1}
+      TRUST_PROXY: ${TRUST_PROXY:-0}
+    ports:
+      - "127.0.0.1:${PORT:-3000}:3000"
+    volumes:
+      - content:/var/lib/imazh
+volumes:
+  content:

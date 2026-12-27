@@ -1,7 +1,8 @@
-import { allPages } from "../lib/store";
-import { url, pages } from "./content";
+import { allPages, sitePages } from "../lib/store";
+import { url } from "./content";
 export const dynamic = "force-dynamic";
 export default function sitemap() {
+  const pages = sitePages();
   return allPages()
     .filter(
       (p) =>

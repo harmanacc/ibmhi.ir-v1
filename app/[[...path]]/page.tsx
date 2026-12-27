@@ -1,12 +1,14 @@
 import { notFound, permanentRedirect } from "next/navigation";
-import { allPages, db } from "../../lib/store";
-import { pages, href, url, fa, services, courses, type Page } from "../content";
-import team from "../../data/team.json";
+import { allPages, db, sitePages, roster } from "../../lib/store";
+import { href, url, fa, services, courses, type Page } from "../content";
+
 import Home, { Cards, Services } from "../Home";
 import { Shop, Account, RequestForm, CommentForm } from "../Forms";
 export const dynamic = "force-dynamic";
 type Props = { params: Promise<{ path?: string[] }> };
 async function lookup({ params }: Props) {
+  const pages = sitePages();
+  if (!pages.length) notFound();
   const slug = decodeURIComponent((await params).path?.join("/") || "");
   const routes: Record<string, string> = {
     "my-account/woo-wish-list": href(7),
@@ -18,7 +20,7 @@ async function lookup({ params }: Props) {
   const all = allPages(),
     p = all.find((x) => x.slug === slug);
   if (!p) notFound();
-  const i = pages.findIndex((x) => x.slug === slug);
+  const i = pages.findIndex((x) => x?.slug === slug);
   const posts = all
     .filter((x) => x.kind === "post" && x.slug !== "blog")
     .sort((a, b) => b.date.localeCompare(a.date, "en", { numeric: true }));
@@ -83,6 +85,8 @@ function Media({ p }: { p: Page }) {
   );
 }
 function People() {
+  const pages = sitePages(),
+    team = roster();
   const profiles = [...pages.slice(16, 23), pages[27], pages[28]];
   const norm = (s: string) => s.replace(/[ ‌]/g, "");
   const other = profiles.filter(
@@ -168,6 +172,7 @@ function Discussion({ p }: { p: Page }) {
   );
 }
 function Content({ p, i, posts, all }: Awaited<ReturnType<typeof lookup>>) {
+  const pages = sitePages();
   const byId = (n: number) =>
     all.find((x) => x.slug === pages[n].slug) ?? pages[n];
   if ([2, 31, 63].includes(i) || ["category", "post_tag"].includes(p.kind))

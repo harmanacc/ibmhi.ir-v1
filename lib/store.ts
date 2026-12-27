@@ -3,7 +3,8 @@ import { mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { cookies } from "next/headers";
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
-import { pages, type Page } from "../app/content";
+import { cache } from "react";
+import type { Page } from "../app/content";
 export const root = process.env.STORAGE_DIR || join(process.cwd(), ".storage");
 let connection: DatabaseSync;
 export function db() {
@@ -12,6 +13,8 @@ export function db() {
   connection = new DatabaseSync(join(root, "site.sqlite"));
   connection.exec(`PRAGMA journal_mode=WAL;
  PRAGMA busy_timeout=5000;
+ CREATE TABLE IF NOT EXISTS catalog(slot INTEGER PRIMARY KEY,slug TEXT UNIQUE NOT NULL,document TEXT NOT NULL);
+ CREATE TABLE IF NOT EXISTS settings(key TEXT PRIMARY KEY,value TEXT NOT NULL);
  CREATE TABLE IF NOT EXISTS entries(slug TEXT PRIMARY KEY,draft TEXT,live TEXT,updated INTEGER);
  CREATE TABLE IF NOT EXISTS media(path TEXT PRIMARY KEY,name TEXT,uploaded INTEGER);
  CREATE TABLE IF NOT EXISTS users(email TEXT PRIMARY KEY,salt TEXT,hash TEXT);
@@ -19,13 +22,6 @@ export function db() {
  CREATE TABLE IF NOT EXISTS comments(id INTEGER PRIMARY KEY,slug TEXT,name TEXT,message TEXT,status TEXT DEFAULT 'در انتظار');
  CREATE TABLE IF NOT EXISTS requests(id INTEGER PRIMARY KEY,owner TEXT,name TEXT,phone TEXT,topic TEXT,message TEXT,created INTEGER,status TEXT DEFAULT 'تازه');
  CREATE TABLE IF NOT EXISTS attempts(id TEXT PRIMARY KEY,n INTEGER,until INTEGER);`);
-  for (const [id, name, message] of [
-    [-2, "زهرا انتظاری", "نمی‌دونم"],
-    [-1, "آیدا سلطانی ثانی", "با سلام مدرک هم ارائه می‌شود ؟"],
-  ] as const)
-    connection
-      .prepare("INSERT OR IGNORE INTO comments VALUES(?,?,?,?,'تأیید شده')")
-      .run(id, pages[33].slug, name, message);
   return connection;
 }
 export const digest = (s: string) =>
@@ -38,6 +34,7 @@ export async function session(admin = false) {
   const row = db()
     .prepare("SELECT owner FROM sessions WHERE id=? AND expires>?")
     .get(digest(id), Date.now());
+  if (admin && row?.owner !== "admin") return "";
   return String(row?.owner || "");
 }
 export async function authorize(owner: string, admin = false) {
@@ -85,8 +82,28 @@ export function allowed(req: Request) {
     !!origin && origin === (process.env.SITE_ORIGIN || new URL(req.url).origin)
   );
 }
-export function allPages(): Page[] {
-  const result = new Map(pages.map((p) => [p.slug, p]));
+// Only the server reads the persistent catalog. React memoizes a snapshot per request.
+export const catalog = cache((): Page[] => {
+  const records: Page[] = [];
+  for (const row of db()
+    .prepare("SELECT slot,document FROM catalog ORDER BY slot")
+    .all()) {
+    records[Number(row.slot)] = JSON.parse(String(row.document));
+  }
+  return records;
+});
+export function roster(): string[][] {
+  const result = db()
+    .prepare("SELECT value FROM settings WHERE key='team'")
+    .get();
+  return JSON.parse(String(result?.value || "[]"));
+}
+export const allPages = cache((): Page[] => {
+  const result = new Map(
+    catalog()
+      .filter(Boolean)
+      .map((p) => [p.slug, p]),
+  );
   for (const { slug, live } of db()
     .prepare("SELECT slug,live FROM entries")
     .all()) {
@@ -94,7 +111,11 @@ export function allPages(): Page[] {
     else if (live === "") result.delete(String(slug));
   }
   return [...result.values()];
-}
+});
+export const sitePages = cache(() => {
+  const live = new Map(allPages().map((p) => [p.slug, p]));
+  return catalog().map((p) => live.get(p.slug) ?? p);
+});
 export function fail(error: string, status = 400) {
   return Response.json({ error }, { status });
 }

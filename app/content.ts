@@ -1,4 +1,4 @@
-import data from "../data/pages.json";
+import { catalog } from "../lib/store";
 export type Page = {
   alt?: string;
   slug: string;
@@ -11,9 +11,9 @@ export type Page = {
   kind: string;
   tags: string[];
 };
-export const pages: Page[] = data;
+
 export const url = (p: Page) => "/" + (p.slug ? p.slug + "/" : "");
-export const href = (i: number) => url(pages[i]);
+export const href = (i: number) => url(catalog()[i]);
 export const services = [13, 14, 170, 171];
 export const courses = [24, 23, 25];
 export const nav: [string, number, number[]][] = [

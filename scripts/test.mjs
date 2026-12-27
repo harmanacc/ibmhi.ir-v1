@@ -3,13 +3,22 @@ import { readFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { randomUUID } from "node:crypto";
-import { spawn } from "node:child_process";
+import { spawn, execFileSync } from "node:child_process";
 import { chromium } from "playwright";
-const pages = JSON.parse(readFileSync("data/pages.json"));
+const archive = process.env.CONTENT_DIR;
+if (!archive) throw Error("Set CONTENT_DIR to the unpacked content bundle");
+const { pages } = JSON.parse(readFileSync(join(archive, "content.json")));
+const token = randomUUID();
 const port = process.env.TEST_PORT || "3248",
   origin = "http://localhost:" + port;
 const storage = mkdtempSync(join(tmpdir(), "imazh-"));
 const password = randomUUID();
+const seed = () =>
+  execFileSync(process.execPath, ["scripts/content-import.mjs", archive], {
+    env: { ...process.env, STORAGE_DIR: storage },
+  });
+seed();
+assert.match(seed().toString(), /Added 0 records/);
 const proc = spawn(
   process.execPath,
   ["node_modules/next/dist/bin/next", "start", "-p", port],
@@ -17,6 +26,8 @@ const proc = spawn(
     env: {
       ...process.env,
       STORAGE_DIR: storage,
+      INGEST_TOKEN: token,
+      SECURE_COOKIES: "0",
       ADMIN_PASSWORD: password,
       SITE_ORIGIN: origin,
     },
@@ -38,7 +49,7 @@ try {
     assert.ok(html.includes("<h1") && html.includes('rel="canonical"'), p.slug);
     for (const path of [...p.images, ...p.videos, ...p.links.map((a) => a[1])])
       if (path.startsWith("/media/"))
-        assert.ok(existsSync("public" + path), path);
+        assert.ok(existsSync(storage + path), path);
   }
   console.log("Checked", pages.length, "routes");
   assert.equal((await fetch(origin + "/api/manage/")).status, 401);
@@ -46,6 +57,49 @@ try {
     (await fetch(origin + "/api/manage/", { method: "POST", body: "{}" }))
       .status,
     403,
+  );
+  const video = await fetch(origin + "/media/video10.mp4", {
+    headers: { range: "bytes=6-15" },
+  });
+  assert.equal(video.status, 206);
+  assert.equal((await video.arrayBuffer()).byteLength, 10);
+  const ingest = async (data, key = token) =>
+    fetch(origin + "/api/ingest/", {
+      method: "POST",
+      headers: {
+        authorization: "Bearer " + key,
+        ...(data instanceof FormData
+          ? {}
+          : { "Content-Type": "application/json" }),
+      },
+      body: data instanceof FormData ? data : JSON.stringify(data),
+    });
+  const article = {
+    title: "نمونه خبر ورودی",
+    body: "مطلب آزمایشی برای بازبینی",
+    category: "news",
+    slug: "sample-draft",
+  };
+  assert.equal((await ingest(article, "bad")).status, 401);
+  assert.equal((await ingest({ ...article, action: "publish" })).status, 400);
+  const form = new FormData();
+  form.append("file", new Blob([readFileSync("public/logo.png")]), "logo.png");
+  const uploaded = await (await ingest(form)).json();
+  assert.match(uploaded.path, /^\/uploads\//);
+  const received = await ingest([{ ...article, images: [uploaded.path] }]);
+  assert.equal(received.status, 201);
+  assert.deepEqual(await received.json(), { drafts: ["news/sample-draft"] });
+  const extra = { ...article, slug: "additional" };
+  assert.equal((await ingest([extra, article])).status, 409);
+  assert.equal((await ingest(extra)).status, 201);
+  assert.equal((await fetch(origin + "/news/sample-draft/")).status, 404);
+  assert.ok(
+    !(await (await fetch(origin + "/sitemap.xml")).text()).includes(
+      "sample-draft",
+    ),
+  );
+  console.log(
+    "Verified repeat import, authenticated draft batches, duplicate rollback, image upload and media seeking",
   );
   browser = await chromium.launch({ args: ["--no-sandbox"] });
   const page = await browser.newPage({
@@ -58,6 +112,7 @@ try {
   await page.goto(origin + "/admin/");
   await page.getByLabel("رمز مدیریت").fill(password);
   await button("ورود").click();
+  await page.getByText(article.title, { exact: true }).first().waitFor();
   await button("نوشته تازه").click();
   await page.getByLabel("عنوان", { exact: true }).fill("خبر آزمایشی");
   await page.getByLabel("متن", { exact: true }).fill("متن خبر آزمایشی");
@@ -73,6 +128,7 @@ try {
   await page.getByText("خبر آزمایشی", { exact: true }).click();
   await button("انتشار").click();
   await page.getByText("منتشر شد", { exact: true }).first().waitFor();
+  seed();
   const html = await (await fetch(news)).text();
   assert.ok(html.includes("متن خبر آزمایشی"));
   assert.ok((await (await fetch(origin + "/")).text()).includes("خبر آزمایشی"));

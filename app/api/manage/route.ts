@@ -1,22 +1,21 @@
 import {
+  catalog,
   session,
   authorize,
   db,
-  root,
   limited,
   allowed,
   same,
   fail,
 } from "../../../lib/store";
-import { randomUUID } from "node:crypto";
-import sharp from "sharp";
-import { join } from "node:path";
-import { pages, Page } from "../../content";
-const categories = [59, 60, 61].map((i) => pages[i].slug);
+import { uploadImage } from "../../../lib/media";
+import type { Page } from "../../content";
+
 const editable = (p: Page) =>
   (p.kind === "post" && p.slug !== "blog") ||
-  (p.kind === "page" && p.body.length > 0 && p.slug !== pages[30].slug);
+  (p.kind === "page" && p.body.length > 0 && p.slug !== catalog()[30].slug);
 function dashboard() {
+  const pages = catalog();
   const list = new Map(
     pages.filter(editable).map((p) => [p.slug, { ...p, state: "منتشر شده" }]),
   );
@@ -54,38 +53,7 @@ export async function POST(req: Request) {
   const logged = await session(true);
   if (req.headers.get("content-type")?.includes("multipart/form-data")) {
     if (!logged) return fail("ورود لازم است", 401);
-    const file = (await req.formData()).get("file");
-    if (!(file instanceof File) || file.size > 10485760)
-      return fail("تصویر باید کمتر از ۱۰ مگابایت باشد");
-    const name = randomUUID() + ".webp";
-    try {
-      const image = sharp(await file.arrayBuffer(), {
-        limitInputPixels: 40000000,
-      });
-      if (
-        !["jpeg", "png", "webp", "avif", "heif"].includes(
-          (await image.metadata()).format || "",
-        )
-      )
-        return fail("این قالب تصویر پشتیبانی نمی‌شود");
-      await image
-        .rotate()
-        .resize({
-          width: 2048,
-          height: 2600,
-          fit: "inside",
-          withoutEnlargement: true,
-        })
-        .webp({ quality: 85 })
-        .toFile(join(root, "uploads", name));
-    } catch {
-      return fail("تصویر قابل خواندن نیست");
-    }
-    const path = "/uploads/" + name;
-    db()
-      .prepare("INSERT INTO media VALUES(?,?,?)")
-      .run(path, file.name.slice(0, 180), Date.now());
-    return Response.json({ path, name: file.name });
+    return uploadImage(req);
   }
   const body = await req.json().catch(() => null);
   if (!body) return fail("درخواست نامعتبر است");
@@ -138,13 +106,15 @@ export async function POST(req: Request) {
         .trim()
         .replace(/[^\p{L}\p{N}]+/gu, "-")
         .slice(0, 90);
-  const orig = pages.find((p) => p.slug === slug);
+  const pages = catalog(),
+    categories = [59, 60, 61].map((i) => pages[i].slug);
+  const orig = pages.find((p) => p?.slug === slug);
   if (orig ? !editable(orig) : !/^news\/[\p{L}\p{N}-]{1,90}$/u.test(slug))
     return fail("نشانی معتبر نیست");
   const existing = db().prepare("SELECT * FROM entries WHERE slug=?").get(slug);
   if (!entry.slug && existing) return fail("خبری با همین عنوان وجود دارد");
   const base =
-    orig || JSON.parse(String(existing?.draft || existing?.live || "null"));
+    JSON.parse(String(existing?.draft || existing?.live || "null")) || orig;
   if (
     !Array.isArray(entry.body) ||
     !entry.body.every((t: unknown) => typeof t === "string") ||

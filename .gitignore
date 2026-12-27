@@ -4,3 +4,8 @@ node_modules
 *.tsbuildinfo
 *.sqlite*
 .storage/
+
+*.tar.gz
+/content/
+/data/
+/public/media/

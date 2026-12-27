@@ -1,14 +1,24 @@
 import "@fontsource-variable/vazirmatn";
 import "./style.css";
 import Header, { Brand } from "./Header";
-import { allPages } from "../lib/store";
-import { nav, pages, href, url } from "./content";
+import { allPages, sitePages } from "../lib/store";
+import { nav, href, url } from "./content";
 export const metadata = {
   metadataBase: new URL("https://ibmhi.ir"),
   icons: { icon: "/logo.png" },
   title: { default: "انستیتو مغز ایماژ", template: "%s | انستیتو مغز ایماژ" },
 };
+export const dynamic = "force-dynamic";
 export default function Layout({ children }: { children: React.ReactNode }) {
+  const pages = sitePages();
+  if (!pages.length)
+    return (
+      <html lang="fa" dir="rtl">
+        <body>
+          <main className="page wrap">محتوای سایت هنوز وارد نشده است.</main>
+        </body>
+      </html>
+    );
   const item = (i: number) => ({ url: href(i), title: pages[i].title });
   return (
     <html lang="fa" dir="rtl">

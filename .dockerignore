@@ -1,0 +1,9 @@
+*
+!package*.json
+!app/
+!lib/
+!public/
+!scripts/
+!next.config.mjs
+!next-env.d.ts
+!tsconfig.json

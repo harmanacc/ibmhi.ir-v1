@@ -1,5 +1,6 @@
 import Signal from "./Signal";
-import { pages, href, services, Page, url, fa } from "./content";
+import { sitePages } from "../lib/store";
+import { href, services, Page, url, fa } from "./content";
 const paths = [
   "M40 64C20 64 13 51 14 38q1-11 12-17Q24 9 38 9q-7 6-1 11 24-2 28 19 3 24-25 25ZM24 40q3-5 7 0m14 0q3-5 7 0M32 50q6 6 12 0M65 9v15m-7-7h14",
   "M32 66v-9Q12 48 18 27C26 0 63 8 62 32l6 12h-8l-2 11q0 4-10 3v8M31 38l8-13 10 10-10 9zM35 25a4 4 0 1 0 8 0 4 4 0 1 0-8 0M26 38a5 5 0 1 0 10 0 5 5 0 1 0-10 0M45 35a4 4 0 1 0 8 0 4 4 0 1 0-8 0",
@@ -7,6 +8,7 @@ const paths = [
   "M39 65S8 47 10 29C12 12 31 10 39 24 49 8 69 15 69 31 69 46 39 65 39 65ZM7 39h19l6-9 7 19 7-15 5 5h20",
 ];
 export function Services() {
+  const pages = sitePages();
   return (
     <div className="grid services">
       {services.map((n, i) => (
@@ -77,6 +79,7 @@ export function Section({
   );
 }
 export default function Home({ posts }: { posts: Page[] }) {
+  const pages = sitePages();
   return (
     <>
       <section className="hero">
@@ -129,15 +132,17 @@ export default function Home({ posts }: { posts: Page[] }) {
           </div>
         </div>
       </section>
-      {[61, 60, 59].map((n) => (
-        <Section key={n} title={pages[n].title} index={n}>
-          <Cards
-            items={posts
-              .filter((p) => p.tags.includes(pages[n].slug))
-              .slice(0, 3)}
-          />
-        </Section>
-      ))}
+      {[61, 60, 59]
+        .filter((n) => posts.some((p) => p.tags.includes(pages[n].slug)))
+        .map((n) => (
+          <Section key={n} title={pages[n].title} index={n}>
+            <Cards
+              items={posts
+                .filter((p) => p.tags.includes(pages[n].slug))
+                .slice(0, 3)}
+            />
+          </Section>
+        ))}
     </>
   );
 }
