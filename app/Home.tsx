@@ -81,7 +81,9 @@ export default function Home({ posts }: { posts: Page[] }) {
     <>
       <section className="hero">
         <div className="intro wrap">
-          <h1>انستیتو مغز ایماژ</h1>
+          <h1>
+            انستیتو مغز <span>ایماژ</span>
+          </h1>
           <p>پژوهش، ارزیابی و درمان در حوزه سلامت مغز و روان</p>
           <div className="actions">
             <a className="btn" href="/contact-2/#request">
