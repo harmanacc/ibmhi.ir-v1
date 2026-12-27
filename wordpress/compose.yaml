@@ -1,0 +1,38 @@
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: imazh
+      MARIADB_USER: imazh
+      MARIADB_PASSWORD: ${DB_PASSWORD:?Generate credentials first}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?Generate credentials first}
+    volumes:
+      - database:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+  site:
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${PORT:-8186}:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: imazh
+      WORDPRESS_DB_USER: imazh
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD}
+      WORDPRESS_CONFIG_EXTRA: |
+        define('DISALLOW_FILE_EDIT', true);
+        define('WP_MEMORY_LIMIT','256M');
+    volumes:
+      - site:/var/www/html
+      - ./tools/php.ini:/usr/local/etc/php/conf.d/imazh.ini:ro
+volumes:
+  database:
+  site:
