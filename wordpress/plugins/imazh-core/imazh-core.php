@@ -7,6 +7,7 @@
  * License: GPL v2 or later
  */
 defined('ABSPATH')||exit;
+require_once __DIR__.'/courses.php';
 add_action('before_woocommerce_init',static function(){
     if(class_exists(Automattic\WooCommerce\Utilities\FeaturesUtil::class))
         Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables',__FILE__,true);
@@ -51,6 +52,8 @@ add_shortcode('imazh_team',function(){
 });
 function imazh_topics(){return ['مشاوره','رزرو نوبت','نوروکیدمپ','نوروایماژ','خدمات سازمانی','دوره‌ها','درخواست کاتالوگ','سایر'];}
 add_shortcode('imazh_contact',function(){
+    $course=absint($_GET['course']??0);
+    $courseName=$course && get_post_status($course)==='publish' && get_post_meta($course,'_imazh_course',true)?get_the_title($course):'';
     ob_start(); ?>
     <div class="split"><div class="stack"><h2>راه‌های ارتباطی</h2>
     <a href="tel:09108101915">مشاوره و نوبت　<bdi>۰۹۱۰۸۱۰۱۹۱۵</bdi></a>
@@ -64,8 +67,8 @@ add_shortcode('imazh_contact',function(){
     <input type="hidden" name="action" value="imazh_contact">
     <label>نام و نام خانوادگی<input name="full_name" required maxlength="100" autocomplete="name"></label>
     <label>شماره همراه<input type="tel" name="phone" dir="ltr" required maxlength="18" autocomplete="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹"></label>
-    <label>موضوع<select name="topic"><?php foreach(imazh_topics() as $topic): ?><option><?= esc_html($topic) ?></option><?php endforeach; ?></select></label>
-    <label>توضیحات اختیاری<textarea name="message" maxlength="1500" placeholder="از نوشتن اطلاعات پزشکی خودداری کنید"></textarea></label>
+    <label>موضوع<select name="topic"><?php foreach(imazh_topics() as $topic): ?><option <?php selected($courseName && $topic==='دوره‌ها'); ?>><?= esc_html($topic) ?></option><?php endforeach; ?></select></label>
+    <label>توضیحات اختیاری<textarea name="message" maxlength="1500" placeholder="از نوشتن اطلاعات پزشکی خودداری کنید"><?= $courseName?esc_textarea('درخواست اطلاعات درباره '.$courseName):'' ?></textarea></label>
     <button class="btn">ارسال درخواست</button></form></div>
     <?php return ob_get_clean();
 });
@@ -108,20 +111,9 @@ add_action('manage_imazh_request_posts_custom_column',function($key,$id){
 add_action('admin_enqueue_scripts',function(){
     if(get_stylesheet()!=='imazh')return;
     wp_enqueue_style('imazh-studio-font',get_stylesheet_directory_uri().'/font.css',[],'1');
-    wp_enqueue_style('imazh-studio',plugins_url('studio.css',__FILE__),['imazh-studio-font'],'1');
+    wp_enqueue_style('imazh-studio',plugins_url('studio.css',__FILE__),['imazh-studio-font'],filemtime(__DIR__.'/studio.css'));
 });
-add_action('wp_dashboard_setup',function(){
-    if(!current_user_can('edit_posts'))return;
-    wp_add_dashboard_widget('imazh_quick','مدیریت ایماژ',function(){
-        echo '<div class="imazh-shortcuts">';
-        foreach(['post-new.php'=>'نوشته تازه','upload.php'=>'کتابخانه رسانه','edit.php?post_status=draft&post_type=post'=>'پیش‌نویس‌ها','edit.php?post_type=page'=>'برگه‌ها','edit-comments.php'=>'دیدگاه‌ها','edit.php?post_type=imazh_request'=>'درخواست‌های مشاوره','admin.php?page=wc-orders'=>'سفارش‌ها','edit.php?post_type=product'=>'محصولات'] as $link=>$title){
-            if(!current_user_can('manage_options')&&str_contains($link,'imazh_request'))continue;
-            if(!current_user_can('manage_woocommerce')&&str_contains($link,'wc-orders'))continue;
-            echo '<a href="'.esc_url(admin_url($link)).'">'.esc_html($title).'</a>';
-        }
-        echo '</div>';
-    });
-});
+require_once __DIR__.'/desk.php';
 
 add_action('admin_menu',function(){
     $screen=add_pages_page('تیم ایماژ','تیم ایماژ','manage_options','imazh-team','imazh_team_screen');

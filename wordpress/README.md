@@ -73,3 +73,11 @@ docker compose exec -T site tar czf - -C /var/www/html . > "$backup/site.tar.gz"
 ```
 
 The portable seed is a point-in-time copy. Never reimport it to update a running store. After backing up, use tools/sync.sh from the source project with the correct local Compose .env to update the custom theme and plugin only. The original seed.php and menu.php are one-time archive migration utilities. They are unnecessary for restore. tools/export.sh is for the pristine local public seed only and does not anonymize a live database. Run the smoke test from the source repository with Node, Playwright Chromium and sharp installed using `node wordpress/tools/check.mjs`.
+
+## میز کار و دوره‌ها
+
+- در صفحه اصلی مدیریت، روی تعداد درخواست‌های باز، سفارش‌های در حال انجام، پیش‌نویس‌ها یا دیدگاه‌ها بزنید. پیوند «پیشخوان اصلی وردپرس» در پایین صفحه، ابزارک‌های پیش‌فرض را باز می‌کند. پیام‌های افزونه‌ها در بخش پیام‌های سیستم باقی می‌مانند.
+- از «ساخت دوره یا برگه» عنوان و محتوای کارگاه را وارد کنید. در «مشخصات دوره» وضعیت، زمان، محل و مدرس را بنویسید. با انتشار برگه، کارگاه در فهرست دوره‌ها قرار می‌گیرد. بعد از برگزاری وضعیت را به «برگزار شده» تغییر دهید. فرم درخواست نام همان دوره را همراه پیام نشان می‌دهد.
+- برای انتشار گزارش تصویری، نوشته تازه بسازید، دسته «رویدادها» و تصویر شاخص را انتخاب کنید. در گالری، پیوند عکس‌ها را روی پرونده رسانه بگذارید تا با انتخاب عکس، نمایش بزرگ و حرکت بین تصاویر فعال شود.
+
+When updating the initial installation from Git, run `tools/sync.sh` then `tools/wp eval-file - <tools/course-data.php` in the wordpress directory once. This adds missing details for the three imported courses. The portable database already includes them. An existing installation running from the packaged folder needs the updated theme and plugin first.

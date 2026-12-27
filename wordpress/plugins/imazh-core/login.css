@@ -1,0 +1,13 @@
+body.login{background:linear-gradient(145deg,#f7fbf9,#edf6f1);color:#163b33;font:15px/1.8 'Vazirmatn Variable',sans-serif}
+body.login #login{padding:clamp(36px,8vh,100px) 0 48px;width:min(380px,90%)}
+.login #login h1 a{width:78px;height:78px;background-size:contain}
+.login #login form{border:0;border-radius:24px;padding:32px;box-shadow:0 12px 48px #10382b0d,0 2px 6px #10382b09}
+.login #login input,.login #login button,.login #login select,.login .language-switcher input{font-family:inherit}
+.login #login input.input{background:#f4f8f6;border:0;border-radius:10px;padding:8px 14px;font-size:17px;min-height:48px;margin:8px 0 20px}
+.login #login button.wp-hide-pw{top:12px;color:#007c5c}
+.login #login .button-primary{background:#007c5c;border:none;border-radius:10px;min-height:44px;padding:0 28px;font-size:16px}
+.login #login .forgetmenot{margin-top:8px}
+.login #login #nav,.login #login #backtoblog{text-align:center}
+.login #login a:hover{color:#007c5c}
+.login #login input.input:focus{box-shadow:0 0 0 2px #007c5c}
+.login .language-switcher :is(select,input.button){color:#00664e;background:#fff;border:none;border-radius:8px;box-shadow:0 2px 10px #10382b0b;font-family:inherit}

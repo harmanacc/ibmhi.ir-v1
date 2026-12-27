@@ -10,7 +10,7 @@ add_action('wp_enqueue_scripts',function(){
     $base=get_template_directory_uri();
     wp_enqueue_style('imazh-font', $base.'/font.css', [],'1');
     wp_enqueue_style('imazh',get_stylesheet_uri(),['imazh-font'],filemtime(get_stylesheet_directory().'/style.css'));
-    wp_enqueue_script('imazh-nav',$base.'/nav.js',[],'1',true);
+    wp_enqueue_script('imazh-nav',$base.'/nav.js',[],filemtime(__DIR__.'/nav.js'),true);
     if(is_front_page()) wp_enqueue_script('imazh-eeg',$base.'/signal.js',[],'1',true);
     if(is_singular() && comments_open() && get_option('thread_comments'))wp_enqueue_script('comment-reply');
 });
@@ -71,4 +71,24 @@ add_filter('wpseo_title',function($title){
 });
 add_filter('wpseo_metadesc',function($description){
     return is_front_page()?'ارزیابی سلامت مغز و روان کودکان و بزرگسالان، خدمات نوروتراپی، پژوهش و آموزش علوم اعصاب در انستیتو مغز ایماژ تهران.':$description;
+});
+
+require_once __DIR__.'/store.php';
+add_action('wp_enqueue_scripts',function(){
+    wp_enqueue_style('imazh-finish',get_template_directory_uri().'/finish.css',['imazh'],filemtime(__DIR__.'/finish.css'));
+},100);
+function imazh_digits($value){
+    return strtr((string)$value,array_combine(range(0,9),preg_split('//u','۰۱۲۳۴۵۶۷۸۹',-1,PREG_SPLIT_NO_EMPTY)));
+}
+function imazh_trace(){
+    echo '<svg class="trace" aria-hidden="true" viewBox="0 0 640 180" fill="none" stroke="currentColor">';
+    for($i=0;$i<22;$i++){
+        $n=$i*3;
+        echo '<path d="M-10 '.(100-$n).' Q80 '.(5+$n*2).' 170 96 T345 80 Q400 '.(150-$n*2).' 490 92 T660 '.(25+$n).'"/>';
+    }
+    echo '</svg>';
+}
+add_filter('get_the_archive_title_prefix','__return_empty_string');
+add_filter('render_block_core/paragraph',static function($html){
+    return trim(wp_strip_all_tags($html))==='\\'?'':$html;
 });

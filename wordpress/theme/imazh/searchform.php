@@ -1,0 +1,1 @@
+<form class="retry" action="<?= esc_url(home_url('/')) ?>" method="get" role="search"><input type="search" name="s" aria-label="جستجو" required placeholder="جستجو در ایماژ"><button class="btn">جستجو</button></form>
