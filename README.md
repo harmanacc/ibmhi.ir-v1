@@ -1,5 +1,7 @@
 # انستیتو مغز ایماژ
 
+[Deployment, Persian dashboard, news publishing and EmDash MCP guide](docs/OPERATIONS.md)
+
 Next.js, React, TypeScript, Vazirmatn, SQLite and Sharp. A single server runs the public site and a Persian RTL editor at `/admin/`. The site requires the separate Imazh content bundle on first installation. Git and the Docker image contain the application, branding and UI copy. Editorial records, biographies, news, original site media, drafts and user uploads live on the server.
 
 ## Single-server Docker installation
