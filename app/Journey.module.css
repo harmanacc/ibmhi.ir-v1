@@ -79,11 +79,6 @@
   font-size: clamp(17px, 1.35vw, 20px);
   margin-bottom: 8px;
 }
-.journey h3 span {
-  display: inline-block;
-  color: var(--green);
-  transition: transform 0.24s;
-}
 .journey p {
   font-size: 15px;
   line-height: 2;
@@ -93,9 +88,6 @@
 .journey a:is(:hover, :focus-visible) .node {
   transform: translateY(-5px);
   box-shadow: 0 12px 32px #15282318;
-}
-.journey a:is(:hover, :focus-visible) h3 span {
-  transform: translateX(-4px);
 }
 @media (max-width: 950px) {
   .journey ol {
@@ -146,8 +138,7 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .journey a .node,
-  .journey h3 span {
+  .journey a .node {
     transition: none;
   }
 }

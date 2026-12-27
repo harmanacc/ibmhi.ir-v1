@@ -3,7 +3,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { allPages, db, sitePages, roster } from "../../lib/store";
 import { href, url, fa, services, courses, type Page } from "../content";
 
-import Home, { Cards, Services } from "../Home";
+import Home, { Cards, Services, ServiceArt } from "../Home";
 import { Shop, Account, RequestForm, CommentForm } from "../Forms";
 export const dynamic = "force-dynamic";
 type Props = { params: Promise<{ path?: string[] }> };
@@ -400,17 +400,21 @@ export default async function Public(props: Props) {
           <div
             className={p.kind === "post" && i !== 31 ? "mast story" : "mast"}
           >
-            <svg viewBox="0 0 380 180" aria-hidden fill="none">
-              {Array.from({ length: 42 }, (_, j) => (
-                <path
-                  key={j}
-                  stroke={j < 12 ? "#98bf49" : "#008164"}
-                  opacity=".65"
-                  strokeWidth=".9"
-                  d={`M0 ${45 + j * 2.2} C72 ${220 - j * 6} 112 ${-62 + j * 7} 184 90 C246 ${232 - j * 7} ${270 + (i % 6) * 10} ${-46 + j * 6} 380 90`}
-                />
-              ))}
-            </svg>
+            {services.includes(i) ? (
+              <ServiceArt index={services.indexOf(i)} />
+            ) : (
+              <svg viewBox="0 0 380 180" aria-hidden fill="none">
+                {Array.from({ length: 42 }, (_, j) => (
+                  <path
+                    key={j}
+                    stroke={j < 12 ? "#98bf49" : "#008164"}
+                    opacity=".65"
+                    strokeWidth=".9"
+                    d={`M0 ${45 + j * 2.2} C72 ${220 - j * 6} 112 ${-62 + j * 7} 184 90 C246 ${232 - j * 7} ${270 + (i % 6) * 10} ${-46 + j * 6} 380 90`}
+                  />
+                ))}
+              </svg>
+            )}
             <div className="crumb">
               <a href="/">خانه</a>
               {p.kind === "post" && i !== 31 && (

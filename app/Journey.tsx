@@ -106,9 +106,7 @@ export default function Journey() {
                   </svg>
                   <b>{fa(i + 1)}</b>
                 </span>
-                <h3>
-                  {title} <span aria-hidden="true">←</span>
-                </h3>
+                <h3>{title}</h3>
                 <p>{text}</p>
               </a>
             </li>
