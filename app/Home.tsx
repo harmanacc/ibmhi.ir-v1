@@ -1,3 +1,4 @@
+import Journey from "./Journey";
 import Signal from "./Signal";
 import { sitePages } from "../lib/store";
 import { href, services, Page, url, fa } from "./content";
@@ -90,6 +91,19 @@ export default function Home({ posts }: { posts: Page[] }) {
           <p>پژوهش، ارزیابی و درمان در حوزه سلامت مغز و روان</p>
           <div className="actions">
             <a className="btn" href="/contact-2/#request">
+              <svg
+                aria-hidden="true"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                fill="none"
+                strokeLinejoin="round"
+                strokeLinecap="round"
+              >
+                <path d="M9 19H5l-3 3V9q0-6 6-6h8q6 0 6 6v4q0 6-6 6h-3M6 11h3l2-4 2 8 2-4h3" />
+              </svg>
               درخواست مشاوره
             </a>
             <a className="more" href="/about-2/">
@@ -111,6 +125,7 @@ export default function Home({ posts }: { posts: Page[] }) {
         </div>
         <Signal />
       </section>
+      <Journey />
       <section className="wrap block serviceBlock">
         <h2>خدمات ایماژ</h2>
         <Services />
@@ -118,6 +133,20 @@ export default function Home({ posts }: { posts: Page[] }) {
       <section className="feature">
         <div className="wrap split">
           <div>
+            <svg
+              className="researchMark"
+              viewBox="0 0 180 60"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+            >
+              {Array.from({ length: 11 }, (_, i) => (
+                <path
+                  key={i}
+                  d={`M0 30 Q32 ${6 + i * 5} 50 30 T90 30 Q108 ${-20 + i * 10} 124 30 T180 30`}
+                />
+              ))}
+            </svg>
             <small>پژوهش در ایماژ</small>
             <h2>پایگاه داده مغز کودکان ایرانی</h2>
           </div>

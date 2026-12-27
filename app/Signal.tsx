@@ -1,8 +1,15 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 // Synthetic traces, with a slow envelope and shorter oscillations within each burst.
+const bands = [
+  { name: "دلتا", symbol: "δ", cycles: 7 },
+  { name: "تتا", symbol: "θ", cycles: 10 },
+  { name: "آلفا", symbol: "α", cycles: 13.7 },
+  { name: "بتا", symbol: "β", cycles: 23 },
+];
 export default function Signal() {
+  const [band, setBand] = useState(2);
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
     const c = ref.current!,
@@ -17,13 +24,25 @@ export default function Signal() {
     function draw() {
       ctx.clearRect(0, 0, w, h);
       const count = w < 580 ? 26 : 44;
+      const trace = ctx.createLinearGradient(0, 0, w, 0);
+      trace.addColorStop(0, "#168968");
+      trace.addColorStop(0.32, "#00a788");
+      trace.addColorStop(0.71, "#00785b");
+      trace.addColorStop(1, "#83b641");
+      const marker = focus >= 0 ? focus : progress * 1.4 - 0.2;
+      let point = -1;
+      ctx.fillStyle = "#59907f40";
+      for (let x = 0; x < w; x += 12) {
+        const tick = x % 120 === 0 ? 12 : x % 60 === 0 ? 7 : 3;
+        ctx.fillRect(x, h * 0.5 - tick * 0.5, 1, tick);
+      }
       for (let j = 0; j < count; j++) {
         const v = j / (count - 1),
           a = v - 0.5;
         ctx.beginPath();
         for (let x = 0; x <= w + 2; x += 1.5) {
           const u = x / w,
-            t = u * 13.7;
+            t = u * bands[band].cycles;
           const bell = (center: number, spread: number) =>
             Math.exp(-(((u - center) / spread) ** 2));
           const burst =
@@ -47,12 +66,25 @@ export default function Signal() {
               0.72 *
                 (bias + (0.062 + burst * 0.31 + scan * 0.048) * signal * 0.87));
           ctx.lineTo(x, y);
+          if (j === Math.floor(count * 0.58) && Math.abs(x - marker * w) < 0.8)
+            point = y;
         }
-        ctx.strokeStyle =
+        ctx.strokeStyle = trace;
+        ctx.globalAlpha =
           j === Math.floor(count * 0.58)
-            ? "#008064"
-            : `rgba(0,${128 + Math.round(36 * v)},${94 + Math.round(36 * v)},${0.16 + 0.48 * Math.pow(Math.sin(v * Math.PI), 3)})`;
-        ctx.lineWidth = j === Math.floor(count * 0.58) ? 1.6 : 0.8;
+            ? 1
+            : 0.14 + 0.52 * Math.sin(v * Math.PI) ** 3;
+        ctx.lineWidth = j === Math.floor(count * 0.58) ? 1.8 : 0.85;
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      if (point >= 0 && marker >= 0 && marker <= 1) {
+        ctx.fillStyle = "#006a50";
+        ctx.beginPath();
+        ctx.arc(marker * w, point, 5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = "white";
+        ctx.lineWidth = 2;
         ctx.stroke();
       }
     }
@@ -91,6 +123,26 @@ export default function Signal() {
       observer.disconnect();
       c.onpointermove = c.onpointerleave = null;
     };
-  }, []);
-  return <canvas ref={ref} className="signal" aria-hidden />;
+  }, [band]);
+  return (
+    <figure className="waves">
+      <canvas ref={ref} className="signal" aria-hidden />
+      <figcaption>
+        <span>نمایش ریتم‌های مغزی</span>
+        <div role="group" aria-label="انتخاب ریتم نمایشی">
+          {bands.map(({ name, symbol }, i) => (
+            <button
+              key={name}
+              type="button"
+              aria-pressed={i === band}
+              onClick={() => setBand(i)}
+            >
+              <i aria-hidden>{symbol}</i>
+              {name}
+            </button>
+          ))}
+        </div>
+      </figcaption>
+    </figure>
+  );
 }

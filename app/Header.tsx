@@ -64,6 +64,19 @@ export default function Header({
             </svg>
           </button>
           <a href="tel:09108101915">
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              fill="none"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M4 3h3l2 5-2 2q2 5 7 7l2-2 5 2v3q0 2-3 1C10 20 4 14 3 6Q2 3 4 3ZM14 3q6 1 7 7m-7-3q2 .5 3 3" />
+            </svg>
             <bdi dir="ltr">۰۹۱۰ ۸۱۰ ۱۹۱۵</bdi>
           </a>
           <button
