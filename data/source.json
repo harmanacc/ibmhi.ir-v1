@@ -1,0 +1,682 @@
+{
+ "": [
+  "page",
+  "https://ibmhi.ir/"
+ ],
+ "shop": [
+  "product",
+  "https://ibmhi.ir/shop/"
+ ],
+ "gallery-2": [
+  "page",
+  "https://ibmhi.ir/gallery-2/"
+ ],
+ "my-account": [
+  "page",
+  "https://ibmhi.ir/my-account/"
+ ],
+ "cart": [
+  "page",
+  "https://ibmhi.ir/cart/"
+ ],
+ "checkout": [
+  "page",
+  "https://ibmhi.ir/checkout/"
+ ],
+ "landing": [
+  "page",
+  "https://ibmhi.ir/landing/"
+ ],
+ "علاقه-مندی-ها": [
+  "page",
+  "https://ibmhi.ir/%d8%b9%d9%84%d8%a7%d9%82%d9%87-%d9%85%d9%86%d8%af%db%8c-%d9%87%d8%a7/"
+ ],
+ "contact-2": [
+  "page",
+  "https://ibmhi.ir/contact-2/"
+ ],
+ "services": [
+  "page",
+  "https://ibmhi.ir/services/"
+ ],
+ "دوره-ها": [
+  "page",
+  "https://ibmhi.ir/%d8%af%d9%88%d8%b1%d9%87-%d9%87%d8%a7/"
+ ],
+ "iranian-child-brain-dataset": [
+  "page",
+  "https://ibmhi.ir/iranian-child-brain-dataset/"
+ ],
+ "cart-2": [
+  "page",
+  "https://ibmhi.ir/cart-2/"
+ ],
+ "نوروکیدمپ": [
+  "page",
+  "https://ibmhi.ir/%d9%86%d9%88%d8%b1%d9%88%da%a9%db%8c%d8%af%d9%85%d9%be/"
+ ],
+ "نوروایماژ": [
+  "page",
+  "https://ibmhi.ir/%d9%86%d9%88%d8%b1%d9%88%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "کاتالوگ-محصولات": [
+  "page",
+  "https://ibmhi.ir/%da%a9%d8%a7%d8%aa%d8%a7%d9%84%d9%88%da%af-%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa/"
+ ],
+ "آیدا-سلطانی-ثانی": [
+  "page",
+  "https://ibmhi.ir/%d8%a2%db%8c%d8%af%d8%a7-%d8%b3%d9%84%d8%b7%d8%a7%d9%86%db%8c-%d8%ab%d8%a7%d9%86%db%8c/"
+ ],
+ "دکتر-فهیمه-پارسایی": [
+  "page",
+  "https://ibmhi.ir/%d8%af%da%a9%d8%aa%d8%b1-%d9%81%d9%87%db%8c%d9%85%d9%87-%d9%be%d8%a7%d8%b1%d8%b3%d8%a7%db%8c%db%8c/"
+ ],
+ "دکتر-بهاره-سیدحسینی": [
+  "page",
+  "https://ibmhi.ir/%d8%af%da%a9%d8%aa%d8%b1-%d8%a8%d9%87%d8%a7%d8%b1%d9%87-%d8%b3%db%8c%d8%af%d8%ad%d8%b3%db%8c%d9%86%db%8c/"
+ ],
+ "فرشید-قبادزاده": [
+  "page",
+  "https://ibmhi.ir/%d9%81%d8%b1%d8%b4%db%8c%d8%af-%d9%82%d8%a8%d8%a7%d8%af%d8%b2%d8%a7%d8%af%d9%87/"
+ ],
+ "زهره-اصغریان": [
+  "page",
+  "https://ibmhi.ir/%d8%b2%d9%87%d8%b1%d9%87-%d8%a7%d8%b5%d8%ba%d8%b1%db%8c%d8%a7%d9%86/"
+ ],
+ "مهراوه-احمدی": [
+  "page",
+  "https://ibmhi.ir/%d9%85%d9%87%d8%b1%d8%a7%d9%88%d9%87-%d8%a7%d8%ad%d9%85%d8%af%db%8c/"
+ ],
+ "دکتر-سعید-صباغی-پور": [
+  "page",
+  "https://ibmhi.ir/%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d8%b9%db%8c%d8%af-%d8%b5%d8%a8%d8%a7%d8%ba%db%8c-%d9%be%d9%88%d8%b1/"
+ ],
+ "erp": [
+  "page",
+  "https://ibmhi.ir/erp/"
+ ],
+ "qeeg": [
+  "page",
+  "https://ibmhi.ir/qeeg/"
+ ],
+ "gottman": [
+  "page",
+  "https://ibmhi.ir/gottman/"
+ ],
+ "about-2": [
+  "page",
+  "https://ibmhi.ir/about-2/"
+ ],
+ "دکتر-محمدعلی-نظری": [
+  "page",
+  "https://ibmhi.ir/%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%ad%d9%85%d8%af%d8%b9%d9%84%db%8c-%d9%86%d8%b8%d8%b1%db%8c/"
+ ],
+ "دکتر-حانیه-سلطانی": [
+  "page",
+  "https://ibmhi.ir/%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%a7%d9%86%db%8c%d9%87-%d8%b3%d9%84%d8%b7%d8%a7%d9%86%db%8c/"
+ ],
+ "cata-imazh": [
+  "page",
+  "https://ibmhi.ir/cata-imazh/"
+ ],
+ "تیم-ایماژ": [
+  "page",
+  "https://ibmhi.ir/%d8%aa%db%8c%d9%85-%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "blog": [
+  "post",
+  "https://ibmhi.ir/blog/"
+ ],
+ "braincast-اپیزودی-چالشی-است-پیرامون-نوروفیدبک": [
+  "post",
+  "https://ibmhi.ir/braincast-%d8%a7%d9%be%db%8c%d8%b2%d9%88%d8%af%db%8c-%da%86%d8%a7%d9%84%d8%b4%db%8c-%d8%a7%d8%b3%d8%aa-%d9%be%db%8c%d8%b1%d8%a7%d9%85%d9%88%d9%86-%d9%86%d9%88%d8%b1%d9%88%d9%81%db%8c%d8%af%d8%a8%da%a9/"
+ ],
+ "معرّفی-نظام-نامه-آرداک-rdoc": [
+  "post",
+  "https://ibmhi.ir/%d9%85%d8%b9%d8%b1%d9%91%d9%81%db%8c-%d9%86%d8%b8%d8%a7%d9%85-%d9%86%d8%a7%d9%85%d9%87-%d8%a2%d8%b1%d8%af%d8%a7%da%a9-rdoc/"
+ ],
+ "blog-one": [
+  "post",
+  "https://ibmhi.ir/blog-one/"
+ ],
+ "آغاز-به-کار-مشترک-انستیتو-مغز-ایماژ-با-م": [
+  "post",
+  "https://ibmhi.ir/%d8%a2%d8%ba%d8%a7%d8%b2-%d8%a8%d9%87-%da%a9%d8%a7%d8%b1-%d9%85%d8%b4%d8%aa%d8%b1%da%a9-%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa%d9%88-%d9%85%d8%ba%d8%b2-%d8%a7%db%8c%d9%85%d8%a7%da%98-%d8%a8%d8%a7-%d9%85/"
+ ],
+ "نوروفیدبک-تاثیرگذار-است-یا-بی-تاثیر؟": [
+  "post",
+  "https://ibmhi.ir/%d9%86%d9%88%d8%b1%d9%88%d9%81%db%8c%d8%af%d8%a8%da%a9-%d8%aa%d8%a7%d8%ab%db%8c%d8%b1%da%af%d8%b0%d8%a7%d8%b1-%d8%a7%d8%b3%d8%aa-%db%8c%d8%a7-%d8%a8%db%8c-%d8%aa%d8%a7%d8%ab%db%8c%d8%b1%d8%9f/"
+ ],
+ "جشن-پایان-سال-1402-انستیتو-مغز-ایماژ": [
+  "post",
+  "https://ibmhi.ir/%d8%ac%d8%b4%d9%86-%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%b3%d8%a7%d9%84-1402-%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa%d9%88-%d9%85%d8%ba%d8%b2-%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "حضور-دکتر-علی-صاحبی-در-انستیتو-مغز-ایما": [
+  "post",
+  "https://ibmhi.ir/%d8%ad%d8%b6%d9%88%d8%b1-%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d9%84%db%8c-%d8%b5%d8%a7%d8%ad%d8%a8%db%8c-%d8%af%d8%b1-%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa%d9%88-%d9%85%d8%ba%d8%b2-%d8%a7%db%8c%d9%85%d8%a7/"
+ ],
+ "رویداد-اینوتکس": [
+  "post",
+  "https://ibmhi.ir/%d8%b1%d9%88%db%8c%d8%af%d8%a7%d8%af-%d8%a7%db%8c%d9%86%d9%88%d8%aa%da%a9%d8%b3/"
+ ],
+ "11004-2": [
+  "post",
+  "https://ibmhi.ir/11004-2/"
+ ],
+ "سمینار-آشنایی-با-علوم-اعصاب-کاربردی": [
+  "post",
+  "https://ibmhi.ir/%d8%b3%d9%85%db%8c%d9%86%d8%a7%d8%b1-%d8%a2%d8%b4%d9%86%d8%a7%db%8c%db%8c-%d8%a8%d8%a7-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d8%b9%d8%b5%d8%a7%d8%a8-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c/"
+ ],
+ "کارگاه-الکتروآنسفالوگرافی-کمّی-و-نور-2": [
+  "post",
+  "https://ibmhi.ir/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c-%d9%88-%d9%86%d9%88%d8%b1-2/"
+ ],
+ "کارگاه-الکتروآنسفالوگرافی-کمّی-و-نور-3": [
+  "post",
+  "https://ibmhi.ir/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c-%d9%88-%d9%86%d9%88%d8%b1-3/"
+ ],
+ "رویداد-نوروتاک": [
+  "post",
+  "https://ibmhi.ir/%d8%b1%d9%88%db%8c%d8%af%d8%a7%d8%af-%d9%86%d9%88%d8%b1%d9%88%d8%aa%d8%a7%da%a9/"
+ ],
+ "یازدهمین-سمپوزیوم-نوروپسیکولوژی-شنا": [
+  "post",
+  "https://ibmhi.ir/%db%8c%d8%a7%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%d8%b3%d9%85%d9%be%d9%88%d8%b2%db%8c%d9%88%d9%85-%d9%86%d9%88%d8%b1%d9%88%d9%be%d8%b3%db%8c%da%a9%d9%88%d9%84%d9%88%da%98%db%8c-%d8%b4%d9%86%d8%a7/"
+ ],
+ "سمپوزیوم-کاربست-علوم-شناختی-در-ارزیاب": [
+  "post",
+  "https://ibmhi.ir/%d8%b3%d9%85%d9%be%d9%88%d8%b2%db%8c%d9%88%d9%85-%da%a9%d8%a7%d8%b1%d8%a8%d8%b3%d8%aa-%d8%b9%d9%84%d9%88%d9%85-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c-%d8%af%d8%b1-%d8%a7%d8%b1%d8%b2%db%8c%d8%a7%d8%a8/"
+ ],
+ "کارگاه-الکتروآنسفالوگرافی-کمّی-و-نور": [
+  "post",
+  "https://ibmhi.ir/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c-%d9%88-%d9%86%d9%88%d8%b1/"
+ ],
+ "رویداد-ریسرچ-پیچ": [
+  "post",
+  "https://ibmhi.ir/%d8%b1%d9%88%db%8c%d8%af%d8%a7%d8%af-%d8%b1%db%8c%d8%b3%d8%b1%da%86-%d9%be%db%8c%da%86/"
+ ],
+ "حضور-سعید-فتحی-روشن": [
+  "post",
+  "https://ibmhi.ir/%d8%ad%d8%b6%d9%88%d8%b1-%d8%b3%d8%b9%db%8c%d8%af-%d9%81%d8%aa%d8%ad%db%8c-%d8%b1%d9%88%d8%b4%d9%86/"
+ ],
+ "حضور-انستیتو-مغز-ایماژ-در-بیست-و-پنجمین": [
+  "post",
+  "https://ibmhi.ir/%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa%d9%88-%d9%85%d8%ba%d8%b2-%d8%a7%db%8c%d9%85%d8%a7%da%98-%d8%af%d8%b1-%d8%a8%db%8c%d8%b3%d8%aa-%d9%88-%d9%be%d9%86%d8%ac%d9%85%db%8c%d9%86/"
+ ],
+ "حضور-انستیتو-مغز-ایماژ-در-دومین-اجلاس-و": [
+  "post",
+  "https://ibmhi.ir/%d8%ad%d8%b6%d9%88%d8%b1-%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa%d9%88-%d9%85%d8%ba%d8%b2-%d8%a7%db%8c%d9%85%d8%a7%da%98-%d8%af%d8%b1-%d8%af%d9%88%d9%85%db%8c%d9%86-%d8%a7%d8%ac%d9%84%d8%a7%d8%b3-%d9%88/"
+ ],
+ "چاپ-تلاش-مستمر-تیم-تحقیق-و-توسعه-انستیت": [
+  "post",
+  "https://ibmhi.ir/%da%86%d8%a7%d9%be-%d8%aa%d9%84%d8%a7%d8%b4-%d9%85%d8%b3%d8%aa%d9%85%d8%b1-%d8%aa%db%8c%d9%85-%d8%aa%d8%ad%d9%82%db%8c%d9%82-%d9%88-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa/"
+ ],
+ "کارگاه-الکتروآنسفالوگرافی-کمّی-و-نور-6": [
+  "post",
+  "https://ibmhi.ir/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c-%d9%88-%d9%86%d9%88%d8%b1-6/"
+ ],
+ "کارگاه-الکتروآنسفالوگرافی-کمّی-و-نور-7": [
+  "post",
+  "https://ibmhi.ir/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c-%d9%88-%d9%86%d9%88%d8%b1-7/"
+ ],
+ "کارگاه-الکتروآنسفالوگرافی-کمّی-و-نور-4": [
+  "post",
+  "https://ibmhi.ir/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c-%d9%88-%d9%86%d9%88%d8%b1-4/"
+ ],
+ "کارگاه-الکتروآنسفالوگرافی-کمّی-و-نور-5": [
+  "post",
+  "https://ibmhi.ir/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c-%d9%88-%d9%86%d9%88%d8%b1-5/"
+ ],
+ "سیزدهمین-کنگره-علوم-اعصاب-پایه-و-بالین": [
+  "post",
+  "https://ibmhi.ir/%d8%b3%db%8c%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%da%a9%d9%86%da%af%d8%b1%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d8%b9%d8%b5%d8%a7%d8%a8-%d9%be%d8%a7%db%8c%d9%87-%d9%88-%d8%a8%d8%a7%d9%84%db%8c%d9%86/"
+ ],
+ "shop/کاربردهای-نوار-مغزی-eeg-در-علوم-شناختی": [
+  "product",
+  "https://ibmhi.ir/shop/%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%d9%87%d8%a7%db%8c-%d9%86%d9%88%d8%a7%d8%b1-%d9%85%d8%ba%d8%b2%db%8c-eeg-%d8%af%d8%b1-%d8%b9%d9%84%d9%88%d9%85-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c/"
+ ],
+ "category/اخبار-ایماژ": [
+  "category",
+  "https://ibmhi.ir/category/%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1-%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "category/دوره-های-رایگان": [
+  "category",
+  "https://ibmhi.ir/category/%d8%af%d9%88%d8%b1%d9%87-%d9%87%d8%a7%db%8c-%d8%b1%d8%a7%db%8c%da%af%d8%a7%d9%86/"
+ ],
+ "category/رویدادها": [
+  "category",
+  "https://ibmhi.ir/category/%d8%b1%d9%88%db%8c%d8%af%d8%a7%d8%af%d9%87%d8%a7/"
+ ],
+ "product-category/book": [
+  "product_cat",
+  "https://ibmhi.ir/product-category/book/"
+ ],
+ "author/soltani": [
+  "author",
+  "https://ibmhi.ir/author/soltani/"
+ ],
+ "tag/brain-map": [
+  "post_tag",
+  "https://ibmhi.ir/tag/brain-map/"
+ ],
+ "tag/nature": [
+  "post_tag",
+  "https://ibmhi.ir/tag/nature/"
+ ],
+ "tag/oic15": [
+  "post_tag",
+  "https://ibmhi.ir/tag/oic15/"
+ ],
+ "tag/research-pitch": [
+  "post_tag",
+  "https://ibmhi.ir/tag/research-pitch/"
+ ],
+ "tag/scientific-data": [
+  "post_tag",
+  "https://ibmhi.ir/tag/scientific-data/"
+ ],
+ "tag/آزمایشگاه-ملی-نقشهبرداری-مغز": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a2%d8%b2%d9%85%d8%a7%db%8c%d8%b4%da%af%d8%a7%d9%87-%d9%85%d9%84%db%8c-%d9%86%d9%82%d8%b4%d9%87%d8%a8%d8%b1%d8%af%d8%a7%d8%b1%db%8c-%d9%85%d8%ba%d8%b2/"
+ ],
+ "tag/آکادمی-علوم-روسیه": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a2%da%a9%d8%a7%d8%af%d9%85%db%8c-%d8%b9%d9%84%d9%88%d9%85-%d8%b1%d9%88%d8%b3%db%8c%d9%87/"
+ ],
+ "tag/اجلاس": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%d8%ac%d9%84%d8%a7%d8%b3/"
+ ],
+ "tag/اختلال-یادگیری": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d9%84-%db%8c%d8%a7%d8%af%da%af%db%8c%d8%b1%db%8c/"
+ ],
+ "tag/ارومیه": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%d8%b1%d9%88%d9%85%db%8c%d9%87/"
+ ],
+ "tag/الکتروآنسفالوگرافی-کمّی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c/"
+ ],
+ "tag/انجمن-علوم-اعصاب-ایران": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%d9%86%d8%ac%d9%85%d9%86-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d8%b9%d8%b5%d8%a7%d8%a8-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
+ ],
+ "tag/انستیتو-مغز": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa%d9%88-%d9%85%d8%ba%d8%b2/"
+ ],
+ "tag/انستیتو-مغز-ایماژ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa%d9%88-%d9%85%d8%ba%d8%b2-%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "tag/ایران": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
+ ],
+ "tag/ایماژ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "tag/اینوتکس": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a7%db%8c%d9%86%d9%88%d8%aa%da%a9%d8%b3/"
+ ],
+ "tag/برنامه-چرخ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%da%86%d8%b1%d8%ae/"
+ ],
+ "tag/برنامه-چرخ-شبکه-چهار": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%da%86%d8%b1%d8%ae-%d8%b4%d8%a8%da%a9%d9%87-%da%86%d9%87%d8%a7%d8%b1/"
+ ],
+ "tag/پارک-علم-و-فناوری-پردیس": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%be%d8%a7%d8%b1%da%a9-%d8%b9%d9%84%d9%85-%d9%88-%d9%81%d9%86%d8%a7%d9%88%d8%b1%db%8c-%d9%be%d8%b1%d8%af%db%8c%d8%b3/"
+ ],
+ "tag/پایگاه-داده-جامع-نقشه-مغزی-بومی-ایران": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%be%d8%a7%db%8c%da%af%d8%a7%d9%87-%d8%af%d8%a7%d8%af%d9%87-%d8%ac%d8%a7%d9%85%d8%b9-%d9%86%d9%82%d8%b4%d9%87-%d9%85%d8%ba%d8%b2%db%8c-%d8%a8%d9%88%d9%85%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
+ ],
+ "tag/پرشین-آپا": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%be%d8%b1%d8%b4%db%8c%d9%86-%d8%a2%d9%be%d8%a7/"
+ ],
+ "tag/پرفسور-یوری-کروپوتف": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%be%d8%b1%d9%81%d8%b3%d9%88%d8%b1-%db%8c%d9%88%d8%b1%db%8c-%da%a9%d8%b1%d9%88%d9%be%d9%88%d8%aa%d9%81/"
+ ],
+ "tag/پژوهش-های-کاربردی-مسئله-محور": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%be%da%98%d9%88%d9%87%d8%b4-%d9%87%d8%a7%db%8c-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c-%d9%85%d8%b3%d8%a6%d9%84%d9%87-%d9%85%d8%ad%d9%88%d8%b1/"
+ ],
+ "tag/پویا-پاک-نژاد": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%be%d9%88%db%8c%d8%a7-%d9%be%d8%a7%da%a9-%d9%86%da%98%d8%a7%d8%af/"
+ ],
+ "tag/تکالیف-شناختی-با-کامپیوتر": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%aa%da%a9%d8%a7%d9%84%db%8c%d9%81-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c-%d8%a8%d8%a7-%da%a9%d8%a7%d9%85%d9%be%db%8c%d9%88%d8%aa%d8%b1/"
+ ],
+ "tag/تولید-دادههای-بومی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%aa%d9%88%d9%84%db%8c%d8%af-%d8%af%d8%a7%d8%af%d9%87%d9%87%d8%a7%db%8c-%d8%a8%d9%88%d9%85%db%8c/"
+ ],
+ "tag/تیم-ایماژ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%aa%db%8c%d9%85-%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "tag/تیم-تحقیق-و-توسعه-انستیتو-مغز-ایماژ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%aa%db%8c%d9%85-%d8%aa%d8%ad%d9%82%db%8c%d9%82-%d9%88-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%a7%d9%86%d8%b3%d8%aa%db%8c%d8%aa%d9%88-%d9%85%d8%ba%d8%b2-%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "tag/جشن-پایان-سال-1402": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%ac%d8%b4%d9%86-%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%b3%d8%a7%d9%84-1402/"
+ ],
+ "tag/خانه-علوم-انسانی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%ae%d8%a7%d9%86%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%86%d8%b3%d8%a7%d9%86%db%8c/"
+ ],
+ "tag/دانش-مغز": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%d8%a7%d9%86%d8%b4-%d9%85%d8%ba%d8%b2/"
+ ],
+ "tag/دانشجویان-علوم-شناختی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d8%b9%d9%84%d9%88%d9%85-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c/"
+ ],
+ "tag/دانشگاه-علوم-پزشکی-اصفهان": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d8%a7%d8%b5%d9%81%d9%87%d8%a7%d9%86/"
+ ],
+ "tag/دانشگاه-علوم-پزشکی-ایران": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
+ ],
+ "tag/دانشگاه-علوم-پزشکی-شهید-بهشتی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%d8%a7%d9%86%d8%b4%da%af%d8%a7%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d8%b4%d9%87%db%8c%d8%af-%d8%a8%d9%87%d8%b4%d8%aa%db%8c/"
+ ],
+ "tag/دکتر-آذرخش-مکری": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%a2%d8%b0%d8%b1%d8%ae%d8%b4-%d9%85%da%a9%d8%b1%db%8c/"
+ ],
+ "tag/دکتر-ایمان-مصدری": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%a7%db%8c%d9%85%d8%a7%d9%86-%d9%85%d8%b5%d8%af%d8%b1%db%8c/"
+ ],
+ "tag/دکتر-حانیه-سلطانی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%a7%d9%86%db%8c%d9%87-%d8%b3%d9%84%d8%b7%d8%a7%d9%86%db%8c/"
+ ],
+ "tag/دکتر-حسین-صفاخیل": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%ad%d8%b3%db%8c%d9%86-%d8%b5%d9%81%d8%a7%d8%ae%db%8c%d9%84/"
+ ],
+ "tag/دکتر-داود-نودهئی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%af%d8%a7%d9%88%d8%af-%d9%86%d9%88%d8%af%d9%87%d8%a6%db%8c/"
+ ],
+ "tag/دکتر-زینب-برزگر": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b2%db%8c%d9%86%d8%a8-%d8%a8%d8%b1%d8%b2%da%af%d8%b1/"
+ ],
+ "tag/دکتر-سئودا-عباسی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d8%a6%d9%88%d8%af%d8%a7-%d8%b9%d8%a8%d8%a7%d8%b3%db%8c/"
+ ],
+ "tag/دکتر-سعید-صباغیپور": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%d8%b9%db%8c%d8%af-%d8%b5%d8%a8%d8%a7%d8%ba%db%8c%d9%be%d9%88%d8%b1/"
+ ],
+ "tag/دکتر-سید-محمد-مهدوی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%db%8c%d8%af-%d9%85%d8%ad%d9%85%d8%af-%d9%85%d9%87%d8%af%d9%88%db%8c/"
+ ],
+ "tag/دکتر-سید-وحید-شریعت": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b3%db%8c%d8%af-%d9%88%d8%ad%db%8c%d8%af-%d8%b4%d8%b1%db%8c%d8%b9%d8%aa/"
+ ],
+ "tag/دکتر-شاهین-آخوندزاده": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b4%d8%a7%d9%87%db%8c%d9%86-%d8%a2%d8%ae%d9%88%d9%86%d8%af%d8%b2%d8%a7%d8%af%d9%87/"
+ ],
+ "tag/دکتر-عباس-بخشی-پور": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d8%a8%d8%a7%d8%b3-%d8%a8%d8%ae%d8%b4%db%8c-%d9%be%d9%88%d8%b1/"
+ ],
+ "tag/دکتر-علی-شهبازی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d9%84%db%8c-%d8%b4%d9%87%d8%a8%d8%a7%d8%b2%db%8c/"
+ ],
+ "tag/دکتر-علی-صاحبی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d9%84%db%8c-%d8%b5%d8%a7%d8%ad%d8%a8%db%8c/"
+ ],
+ "tag/دکتر-علیرضا-زالی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d8%b9%d9%84%db%8c%d8%b1%d8%b6%d8%a7-%d8%b2%d8%a7%d9%84%db%8c/"
+ ],
+ "tag/دکتر-فردیس-هاشمیزاده": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d9%81%d8%b1%d8%af%db%8c%d8%b3-%d9%87%d8%a7%d8%b4%d9%85%db%8c%d8%b2%d8%a7%d8%af%d9%87/"
+ ],
+ "tag/دکتر-فرهاد-فرخنده-طالع-ناوی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d9%81%d8%b1%d9%87%d8%a7%d8%af-%d9%81%d8%b1%d8%ae%d9%86%d8%af%d9%87-%d8%b7%d8%a7%d9%84%d8%b9-%d9%86%d8%a7%d9%88%db%8c/"
+ ],
+ "tag/دکتر-کمال-خرازی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%da%a9%d9%85%d8%a7%d9%84-%d8%ae%d8%b1%d8%a7%d8%b2%db%8c/"
+ ],
+ "tag/دکتر-محمد-نامی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%ad%d9%85%d8%af-%d9%86%d8%a7%d9%85%db%8c/"
+ ],
+ "tag/دکتر-محمدتقی-جغتایی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%ad%d9%85%d8%af%d8%aa%d9%82%db%8c-%d8%ac%d8%ba%d8%aa%d8%a7%db%8c%db%8c/"
+ ],
+ "tag/دکتر-محمدعلی-صحرائیان": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%ad%d9%85%d8%af%d8%b9%d9%84%db%8c-%d8%b5%d8%ad%d8%b1%d8%a7%d8%a6%db%8c%d8%a7%d9%86/"
+ ],
+ "tag/دکتر-محمدعلی-نظری": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%ad%d9%85%d8%af%d8%b9%d9%84%db%8c-%d9%86%d8%b8%d8%b1%db%8c/"
+ ],
+ "tag/دکتر-مریم-رضائیان": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%da%a9%d8%aa%d8%b1-%d9%85%d8%b1%db%8c%d9%85-%d8%b1%d8%b6%d8%a7%d8%a6%db%8c%d8%a7%d9%86/"
+ ],
+ "tag/دوره-های-رایگان-آموزشی-عصب-شناختی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%d9%88%d8%b1%d9%87-%d9%87%d8%a7%db%8c-%d8%b1%d8%a7%db%8c%da%af%d8%a7%d9%86-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c-%d8%b9%d8%b5%d8%a8-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c/"
+ ],
+ "tag/دوره-های-رایگان-ایماژ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%d9%88%d8%b1%d9%87-%d9%87%d8%a7%db%8c-%d8%b1%d8%a7%db%8c%da%af%d8%a7%d9%86-%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "tag/دوره-های-رایگان-مغز": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%d9%88%d8%b1%d9%87-%d9%87%d8%a7%db%8c-%d8%b1%d8%a7%db%8c%da%af%d8%a7%d9%86-%d9%85%d8%ba%d8%b2/"
+ ],
+ "tag/دیپلماسی-علمی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%db%8c%d9%be%d9%84%d9%85%d8%a7%d8%b3%db%8c-%d8%b9%d9%84%d9%85%db%8c/"
+ ],
+ "tag/دیتابیس-ایرانیان": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%af%db%8c%d8%aa%d8%a7%d8%a8%db%8c%d8%b3-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c%d8%a7%d9%86/"
+ ],
+ "tag/روانشناسی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b1%d9%88%d8%a7%d9%86%d8%b4%d9%86%d8%a7%d8%b3%db%8c/"
+ ],
+ "tag/ریسرچ-پیچ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b1%db%8c%d8%b3%d8%b1%da%86-%d9%be%db%8c%da%86/"
+ ],
+ "tag/زهره-اصغریان": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b2%d9%87%d8%b1%d9%87-%d8%a7%d8%b5%d8%ba%d8%b1%db%8c%d8%a7%d9%86/"
+ ],
+ "tag/سازمان-متخصصین-و-مدیران-ایران": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b3%d8%a7%d8%b2%d9%85%d8%a7%d9%86-%d9%85%d8%aa%d8%ae%d8%b5%d8%b5%db%8c%d9%86-%d9%88-%d9%85%d8%af%db%8c%d8%b1%d8%a7%d9%86-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/"
+ ],
+ "tag/سالن-همایش-های-بنیاد-فرهنگی-رفاه": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b3%d8%a7%d9%84%d9%86-%d9%87%d9%85%d8%a7%db%8c%d8%b4-%d9%87%d8%a7%db%8c-%d8%a8%d9%86%db%8c%d8%a7%d8%af-%d9%81%d8%b1%d9%87%d9%86%da%af%db%8c-%d8%b1%d9%81%d8%a7%d9%87/"
+ ],
+ "tag/ستاد-توسعه-علوم-و-فناوریهای-شناختی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b3%d8%aa%d8%a7%d8%af-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d9%88-%d9%81%d9%86%d8%a7%d9%88%d8%b1%db%8c%d9%87%d8%a7%db%8c-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c/"
+ ],
+ "tag/سعید-فتحی-روشن": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b3%d8%b9%db%8c%d8%af-%d9%81%d8%aa%d8%ad%db%8c-%d8%b1%d9%88%d8%b4%d9%86/"
+ ],
+ "tag/سلامت-روان": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b3%d9%84%d8%a7%d9%85%d8%aa-%d8%b1%d9%88%d8%a7%d9%86/"
+ ],
+ "tag/سلامت-مغز": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b3%d9%84%d8%a7%d9%85%d8%aa-%d9%85%d8%ba%d8%b2/"
+ ],
+ "tag/سمپوزیوم-کاربست-علوم-شناختی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b3%d9%85%d9%be%d9%88%d8%b2%db%8c%d9%88%d9%85-%da%a9%d8%a7%d8%b1%d8%a8%d8%b3%d8%aa-%d8%b9%d9%84%d9%88%d9%85-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c/"
+ ],
+ "tag/سیاوش-صفاریانپور": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b3%db%8c%d8%a7%d9%88%d8%b4-%d8%b5%d9%81%d8%a7%d8%b1%db%8c%d8%a7%d9%86%d9%be%d9%88%d8%b1/"
+ ],
+ "tag/شایستگی-های-مدیریتی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b4%d8%a7%db%8c%d8%b3%d8%aa%da%af%db%8c-%d9%87%d8%a7%db%8c-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa%db%8c/"
+ ],
+ "tag/صادق-خانیعلیاکبری": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b5%d8%a7%d8%af%d9%82-%d8%ae%d8%a7%d9%86%db%8c%d8%b9%d9%84%db%8c%d8%a7%da%a9%d8%a8%d8%b1%db%8c/"
+ ],
+ "tag/عرفان-نظری": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b9%d8%b1%d9%81%d8%a7%d9%86-%d9%86%d8%b8%d8%b1%db%8c/"
+ ],
+ "tag/علوم-اعصاب-شناختی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d8%b9%d8%b5%d8%a7%d8%a8-%d8%b4%d9%86%d8%a7%d8%ae%d8%aa%db%8c/"
+ ],
+ "tag/علوم-اعصاب-کاربردی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d8%b9%d8%b5%d8%a7%d8%a8-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c/"
+ ],
+ "tag/کارگاه": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87/"
+ ],
+ "tag/کارگاه-الکتروآنسفالوگرافی-کمّی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%da%a9%d8%a7%d8%b1%da%af%d8%a7%d9%87-%d8%a7%d9%84%da%a9%d8%aa%d8%b1%d9%88%d8%a2%d9%86%d8%b3%d9%81%d8%a7%d9%84%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d9%85%d9%91%db%8c/"
+ ],
+ "tag/کتر-افشین-زرقی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%da%a9%d8%aa%d8%b1-%d8%a7%d9%81%d8%b4%db%8c%d9%86-%d8%b2%d8%b1%d9%82%db%8c/"
+ ],
+ "tag/کشورهای-اسلامی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%da%a9%d8%b4%d9%88%d8%b1%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%db%8c/"
+ ],
+ "tag/کنگره-علوم-اعصاب-پایه-و-بالینی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%da%a9%d9%86%da%af%d8%b1%d9%87-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d8%b9%d8%b5%d8%a7%d8%a8-%d9%be%d8%a7%db%8c%d9%87-%d9%88-%d8%a8%d8%a7%d9%84%db%8c%d9%86%db%8c/"
+ ],
+ "tag/گرایشهای-مختلف-نوروپسیکولوژی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%da%af%d8%b1%d8%a7%db%8c%d8%b4%d9%87%d8%a7%db%8c-%d9%85%d8%ae%d8%aa%d9%84%d9%81-%d9%86%d9%88%d8%b1%d9%88%d9%be%d8%b3%db%8c%da%a9%d9%88%d9%84%d9%88%da%98%db%8c/"
+ ],
+ "tag/گروه-آموزشی-نوید": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%da%af%d8%b1%d9%88%d9%87-%d8%a2%d9%85%d9%88%d8%b2%d8%b4%db%8c-%d9%86%d9%88%db%8c%d8%af/"
+ ],
+ "tag/محمدرضا-هاشمیزاده": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d8%ad%d9%85%d8%af%d8%b1%d8%b6%d8%a7-%d9%87%d8%a7%d8%b4%d9%85%db%8c%d8%b2%d8%a7%d8%af%d9%87/"
+ ],
+ "tag/مرکز-تخصصی-مشاوره-فرنام": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d8%b1%da%a9%d8%b2-%d8%aa%d8%ae%d8%b5%d8%b5%db%8c-%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d9%87-%d9%81%d8%b1%d9%86%d8%a7%d9%85/"
+ ],
+ "tag/مرکز-همایشهای-رازی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d8%b1%da%a9%d8%b2-%d9%87%d9%85%d8%a7%db%8c%d8%b4%d9%87%d8%a7%db%8c-%d8%b1%d8%a7%d8%b2%db%8c/"
+ ],
+ "tag/مسئولان-نظام-سلامت-و-فعالان-حوزه-پژوهش": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d8%b3%d8%a6%d9%88%d9%84%d8%a7%d9%86-%d9%86%d8%b8%d8%a7%d9%85-%d8%b3%d9%84%d8%a7%d9%85%d8%aa-%d9%88-%d9%81%d8%b9%d8%a7%d9%84%d8%a7%d9%86-%d8%ad%d9%88%d8%b2%d9%87-%d9%be%da%98%d9%88%d9%87%d8%b4/"
+ ],
+ "tag/منتالیست": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d9%86%d8%aa%d8%a7%d9%84%db%8c%d8%b3%d8%aa/"
+ ],
+ "tag/مهندس-فرشید-قبادزاده": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d9%87%d9%86%d8%af%d8%b3-%d9%81%d8%b1%d8%b4%db%8c%d8%af-%d9%82%d8%a8%d8%a7%d8%af%d8%b2%d8%a7%d8%af%d9%87/"
+ ],
+ "tag/مهندسی-پزشکی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d9%87%d9%86%d8%af%d8%b3%db%8c-%d9%be%d8%b2%d8%b4%da%a9%db%8c/"
+ ],
+ "tag/موسسه-تاک": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d8%aa%d8%a7%da%a9/"
+ ],
+ "tag/موسسه-رویش-مهر": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%d9%88%d8%b3%d8%b3%d9%87-%d8%b1%d9%88%db%8c%d8%b4-%d9%85%d9%87%d8%b1/"
+ ],
+ "tag/میزگرد-علمی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%85%db%8c%d8%b2%da%af%d8%b1%d8%af-%d8%b9%d9%84%d9%85%db%8c/"
+ ],
+ "tag/نرم-افزار-عملکرد-مغز": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%86%d8%b1%d9%85-%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d8%b9%d9%85%d9%84%da%a9%d8%b1%d8%af-%d9%85%d8%ba%d8%b2/"
+ ],
+ "tag/نوروایماژ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%86%d9%88%d8%b1%d9%88%d8%a7%db%8c%d9%85%d8%a7%da%98/"
+ ],
+ "tag/نوروتاک": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%86%d9%88%d8%b1%d9%88%d8%aa%d8%a7%da%a9/"
+ ],
+ "tag/نوروساینس": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%86%d9%88%d8%b1%d9%88%d8%b3%d8%a7%db%8c%d9%86%d8%b3/"
+ ],
+ "tag/نوروفیدبک": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%86%d9%88%d8%b1%d9%88%d9%81%db%8c%d8%af%d8%a8%da%a9/"
+ ],
+ "tag/نوروکیدمپ": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%86%d9%88%d8%b1%d9%88%da%a9%db%8c%d8%af%d9%85%d9%be/"
+ ],
+ "tag/هتل-اسپیناس-پالاس": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%87%d8%aa%d9%84-%d8%a7%d8%b3%d9%be%db%8c%d9%86%d8%a7%d8%b3-%d9%be%d8%a7%d9%84%d8%a7%d8%b3/"
+ ],
+ "tag/وزرای-آموزش-عالی": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%d9%88%d8%b2%d8%b1%d8%a7%db%8c-%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d8%b9%d8%a7%d9%84%db%8c/"
+ ],
+ "tag/یازدهمین-سمپوزیوم-نوروپسیکولوژی-شنا": [
+  "post_tag",
+  "https://ibmhi.ir/tag/%db%8c%d8%a7%d8%b2%d8%af%d9%87%d9%85%db%8c%d9%86-%d8%b3%d9%85%d9%be%d9%88%d8%b2%db%8c%d9%88%d9%85-%d9%86%d9%88%d8%b1%d9%88%d9%be%d8%b3%db%8c%da%a9%d9%88%d9%84%d9%88%da%98%db%8c-%d8%b4%d9%86%d8%a7/"
+ ]
+}

@@ -1,0 +1,181 @@
+body:has(.studio) footer {
+  display: none;
+}
+.studio {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  background: var(--paper);
+  min-height: 100dvh;
+}
+.login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.login form {
+  width: min(100%, 400px);
+}
+.studio h1 {
+  font-size: 28px;
+  margin-block: 32px;
+}
+.rail {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 32px 24px;
+  gap: 8px;
+}
+.rail .brand {
+  margin-block-end: 40px;
+}
+.rail button {
+  text-align: start;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+.selected {
+  background: var(--paper);
+  color: var(--green);
+}
+.workspace {
+  padding: 24px 48px;
+  width: min(100%, 1200px);
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+.workspace > input {
+  max-width: 440px;
+  margin-block: 12px 32px;
+}
+.workspace [role="status"]:not(:empty) {
+  margin-block: 12px;
+  color: var(--green);
+}
+.list button {
+  width: 100%;
+  text-align: start;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+  border-radius: 12px;
+}
+.list button:hover {
+  background: var(--paper);
+}
+.list img {
+  height: 56px;
+  width: 72px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.list small {
+  white-space: nowrap;
+  margin-inline-start: auto;
+}
+.editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 228px;
+  gap: 32px;
+  align-items: start;
+}
+.publish {
+  position: sticky;
+  inset-block-start: 24px;
+  gap: 16px;
+}
+.library {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 24px 16px;
+  font-size: 14px;
+  margin-block: 16px;
+}
+.library img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-block-end: 8px;
+}
+.library span {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.library button {
+  display: block;
+  max-width: 100%;
+}
+.uploader {
+  padding: 32px 16px;
+  text-align: center;
+  border-radius: 16px;
+  background: white;
+  margin-block: 16px 24px;
+  box-shadow: var(--small);
+}
+.uploader p {
+  font-size: 14px;
+  margin-block: 8px;
+}
+input[hidden] {
+  display: none;
+}
+@media (max-width: 960px) {
+  .studio:not(.login) {
+    display: block;
+  }
+  .rail {
+    flex-direction: row;
+    align-items: center;
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+  .rail button {
+    padding: 8px;
+    font-size: 14px;
+  }
+  .rail .brand {
+    margin: 0;
+  }
+  .workspace {
+    padding: 16px;
+  }
+  .list {
+    padding: 8px;
+  }
+  .list button {
+    gap: 12px;
+    padding: 12px;
+    font-size: 14px;
+    flex-wrap: wrap;
+  }
+  .editor {
+    display: block;
+  }
+  .publish {
+    position: static;
+    margin-block: 24px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .studio h1 {
+    font-size: 24px;
+    margin-block: 16px;
+  }
+  .list img {
+    width: 48px;
+    height: 48px;
+  }
+  .list span {
+    flex: 1;
+    min-width: 120px;
+  }
+  .list small {
+    font-size: 12px;
+  }
+}
