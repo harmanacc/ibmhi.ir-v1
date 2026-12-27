@@ -11,11 +11,23 @@ try{
  const visit=async(path)=>{const r=await p.goto(base+path,{waitUntil:'domcontentloaded'});assert.equal(r.status(),200);await p.evaluate(()=>document.fonts.ready)}
  const shot=async(name)=>{await sharp(await p.screenshot()).resize({width:960,withoutEnlargement:true}).png().toFile('/tmp/imazh-'+name+'.png')}
  await visit('/')
- await p.locator('.waves button').first().click()
- assert.equal(await p.locator('.waves button').first().getAttribute('aria-pressed'),'true')
+ await p.locator('.mind').evaluate(img=>img.decode())
+ assert.match(await p.locator('.mind').evaluate(img=>img.currentSrc),/mind-1080.webp/)
+ assert.equal(await p.locator('.services .cutout').count(),4)
+ await p.locator('.studyArt').evaluate(img=>img.decode())
+ await p.emulateMedia({reducedMotion:'reduce'})
+ assert.equal(await p.locator('.mind').evaluate(el=>getComputedStyle(el).animationName),'none')
  await shot('home')
  await p.setViewportSize({width:390,height:844})
+ await visit('/')
+ await p.locator('.mind').evaluate(img=>img.decode())
+ assert.equal(await p.locator('.mast').evaluate(el=>el.getBoundingClientRect().top),0)
  await shot('mobile')
+ for(let index=0;index<4;index++){
+   await p.locator('.services a').nth(index).click()
+   await p.locator('.paperTitle .cutout-'+index).waitFor()
+   await visit('/')
+ }
  await p.evaluate(()=>window.scrollTo(0,600))
  assert.equal(await p.locator('.mast').evaluate(el=>el.getBoundingClientRect().top),0)
  await p.click('.toggleNav')

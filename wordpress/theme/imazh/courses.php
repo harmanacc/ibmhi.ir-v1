@@ -14,7 +14,7 @@ $items=get_posts(['post_type'=>'page','meta_key'=>'_imazh_course','numberposts'=
         <strong><?= esc_html($details['when']) ?></strong>
         <div><h3><?= esc_html($item->post_title) ?></h3><p><?= esc_html($details['teacher']) ?></p></div>
         <span><?= esc_html($details['where']) ?></span>
-        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M25 14H4m9-9-9 9 9 9"/></svg>
+        <span class="more">جزئیات دوره</span>
     </a>
     <?php endforeach;endforeach; ?>
 </section>

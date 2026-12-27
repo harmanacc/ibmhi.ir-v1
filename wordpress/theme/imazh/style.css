@@ -1,7 +1,7 @@
 /*
 Theme Name: ایماژ
 Description: پوسته فارسی انستیتو مغز ایماژ با پشتیبانی از ووکامرس
-Version: 1.0.0
+Version: 1.1.0
 Requires PHP: 8.1
 Text Domain: imazh
 License: GPL v2 or later
@@ -191,35 +191,13 @@ button:disabled {
 .toggleNav {
   display: none;
 }
-.intro {
-  text-align: center;
-  padding-block-start: clamp(72px, 7vw, 112px);
-}
-.intro h1 {
-  font-size: clamp(64px, 6.55vw, 104px);
-  font-weight: 820;
-  line-height: 1.45;
-}
-.intro h1 span {
-  display: inline-block;
-  color: var(--green);
-  font-weight: 900;
-  transform: skewX(-10deg);
-}
-.intro p {
-  font-size: clamp(20px, 1.65vw, 26px);
-  margin-block-start: 8px;
-}
+
 .actions,
 .inline {
   gap: 24px;
   flex-wrap: wrap;
 }
-.actions {
-  justify-content: center;
-  margin-block-start: 32px;
-  gap: 32px;
-}
+
 .more {
   display: inline-flex;
   gap: 12px;
@@ -232,12 +210,7 @@ button:disabled {
   text-decoration: underline;
   text-underline-offset: 6px;
 }
-.signal {
-  width: 100%;
-  height: clamp(240px, 21vw, 372px);
-  display: block;
-  margin-block: 8px 0;
-}
+
 .block {
   padding-block: 80px;
 }
@@ -257,31 +230,7 @@ h3 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 32px;
 }
-.serviceBlock {
-  display: grid;
-  grid-template-columns: 1fr 4fr;
-  align-items: start;
-  padding-block-start: 48px;
-}
-.serviceBlock h2 {
-  font-size: 28px;
-}
-.services a {
-  display: grid;
-  grid-template-columns: 40px 1fr;
-  column-gap: 12px;
-  align-items: center;
-}
-.services a p {
-  grid-column: 2;
-  font-size: 15px;
-  line-height: 1.9;
-  margin-block-start: 4px;
-}
-.art {
-  width: 40px;
-  color: var(--green);
-}
+
 .feature {
   padding-block: 80px;
   background: var(--paper);
@@ -483,9 +432,8 @@ iframe {
   color: var(--muted);
 }
 .contentPage .inline,
-.contentPage .services {
-  margin-block: 24px;
-}
+.contentPage
+
 .contentPage .split {
   align-items: start;
 }
@@ -538,13 +486,7 @@ iframe {
     color: var(--muted);
     width: auto;
   }
-  .serviceBlock {
-    display: block;
-  }
-  .serviceBlock h2 {
-    margin-block-end: 32px;
-  }
-  .services,
+
   .team {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -568,33 +510,13 @@ iframe {
   .tools button svg {
     width: 20px;
   }
-  .intro {
-    padding-block-start: 64px;
-  }
-  .intro h1 {
-    font-size: clamp(40px, 11.4vw, 64px);
-  }
-  .intro p {
-    font-size: 17px;
-    max-width: 300px;
-    margin: 16px auto 0;
-    text-wrap: balance;
-  }
-  .actions {
-    gap: 24px;
-    margin-block-start: 24px;
-    font-size: 15px;
-  }
+
   .btn,
   .soft {
     padding: 12px 16px;
   }
-  .signal {
-    height: 192px;
-    margin-block-start: 24px;
-  }
+
   .block,
-  .page,
   .feature {
     padding-block: 40px;
   }
@@ -617,12 +539,7 @@ iframe {
     grid-template-columns: 1fr;
     gap: 32px;
   }
-  .services a {
-    display: block;
-  }
-  .art {
-    margin-block-end: 8px;
-  }
+
   .services h3,
   .team h3 {
     font-size: 17px;
@@ -664,10 +581,7 @@ iframe {
   .tools a {
     display: none;
   }
-  .actions {
-    gap: 12px;
-  }
-  .services,
+
   .team {
     grid-template-columns: 1fr;
   }
@@ -677,24 +591,7 @@ iframe {
     transition: none !important;
   }
 }
-.services a {
-  align-content: start;
-}
-.services h3 {
-  font-size: 18px;
-}
-.services a p {
-  grid-column: 1/-1;
-}
-.services {
-  align-items: start;
-}
-.signal {
-  margin-block-start: 16px;
-}
-.serviceBlock {
-  padding-block-start: 40px;
-}
+
 .profile {
   display: grid;
   grid-template-columns: 24% 1fr;
@@ -740,151 +637,22 @@ iframe {
   color: var(--green);
   font-weight: 600;
 }
-.hero {
-  background: linear-gradient(180deg, #fff 32%, #f8fcfa 100%);
+.feature h2 {margin-block-start:8px}
+.cards a:hover h3 {color:var(--green)}
+@media (max-width:760px){
+  .tools a {gap:6px}
+  .tools a svg {width:16px}
 }
-.intro {
-  padding-block-start: clamp(48px, 5vw, 80px);
-}
-.intro .btn {
-  box-shadow: 0 6px 18px #1528231f;
-}
-.waves {
-  padding-block-end: 40px;
-}
-.waves figcaption,
-.waves figcaption div,
-.waves button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.waves figcaption {
-  gap: 20px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.waves figcaption div {
-  background: white;
-  box-shadow: var(--shadow);
-  padding: 4px;
-  border-radius: 14px;
-  gap: 4px;
-}
-.waves button {
-  gap: 8px;
-  padding: 6px 16px;
-  border-radius: 10px;
-  font-weight: 500;
-  min-height: 40px;
-}
-.waves i {
-  font:
-    20px Georgia,
-    serif;
-  color: var(--green);
-}
-.waves button[aria-pressed="true"] {
-  background: #e2f4ea;
-  color: #00644f;
-}
-.hero + section {
-  margin-block-start: 0;
-}
-.services a {
-  padding: 20px;
-  border-radius: 18px;
-  box-shadow: var(--shadow);
-  height: 100%;
-  background: #fff;
-}
-.services a:hover {
-  box-shadow: 0 8px 32px #1528231c;
-}
-.services {
-  align-items: stretch;
-  gap: 16px;
-}
-.serviceBlock {
-  display: block;
-  padding-block-start: 56px;
-}
-.serviceBlock h2 {
-  margin-block-end: 28px;
-}
-.feature {
-  background: #0d3e34;
-  color: white;
-}
-.feature small,
-.feature a,
-.researchMark {
-  color: #a9e7c0;
-}
-.researchMark {
-  width: 124px;
-  margin-block-end: 12px;
-}
-.feature p {
-  color: #e2f6ec;
-}
-.feature h2 {
-  margin-block-start: 8px;
-}
-.cards a:hover h3 {
-  color: var(--green);
-}
-@media (max-width: 760px) {
-  .waves figcaption {
-    flex-direction: column;
-    gap: 8px;
-    font-size: 13px;
-  }
-  .waves button {
-    padding: 6px 12px;
-    gap: 6px;
-  }
-  .waves {
-    padding-block-end: 32px;
-  }
-  .waves .signal {
-    margin-top: 12px;
-    height: 164px;
-  }
-  .services a {
-    padding: 16px;
-  }
-  .intro {
-    padding-block-start: 56px;
-  }
-  .tools a {
-    gap: 6px;
-  }
-  .tools a svg {
-    width: 16px;
-  }
-}
-@media (max-width: 360px) {
-  .tools a {
-    display: none;
-  }
-  .waves button {
-    padding: 6px 8px;
-  }
-  .actions {
-    font-size: 14px;
-  }
-}
-
 .journey {
   padding-block: clamp(48px, 5vw, 80px);
   margin-block: 24px;
-  background: linear-gradient(180deg, #f6faf8, #eef7f3);
+  background: var(--paper);
   text-align: center;
-  --amber: #d88236;
+  --amber: #80ac37;
 }
 .journey h2 {
-  font-size: clamp(24px, 2.45vw, 36px);
+  font-size: clamp(23px, 2.65vw, 42px);
+  font-weight: 800;
 }
 .journey h2 span,
 .node {
@@ -956,11 +724,6 @@ iframe {
   font-size: clamp(17px, 1.35vw, 20px);
   margin-bottom: 8px;
 }
-.journey h3 span {
-  display: inline-block;
-  color: var(--green);
-  transition: transform 0.24s;
-}
 .journey p {
   font-size: 15px;
   line-height: 2;
@@ -970,9 +733,6 @@ iframe {
 .journey a:is(:hover, :focus-visible) .node {
   transform: translateY(-5px);
   box-shadow: 0 12px 32px #15282318;
-}
-.journey a:is(:hover, :focus-visible) h3 span {
-  transform: translateX(-4px);
 }
 @media (max-width: 950px) {
   .journey ol {
@@ -1019,16 +779,15 @@ iframe {
     top: 72px;
     bottom: -32px;
     width: 2px;
-    background: repeating-linear-gradient(#e4a56d 0 4px, transparent 4px 9px);
+    background: repeating-linear-gradient(#94b89a 0 4px, transparent 4px 9px);
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .journey a .node,
-  .journey h3 span {
+  .journey a .node {
     transition: none;
   }
 }
-/* WordPress navigation and article layouts */
+
 .skip{position:fixed;inset-block-start:-100px;background:white;padding:16px;z-index:100}.skip:focus{inset-block-start:0}
 .mainNav ul{list-style:none;margin:0;padding:0}
 .mainNav .links{display:flex;gap:clamp(16px,2.35vw,40px)}

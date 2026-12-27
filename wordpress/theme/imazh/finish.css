@@ -22,9 +22,9 @@ body .mast,body.admin-bar .mast{position:sticky;inset-block-start:var(--wp-admin
 .gallery img{cursor:zoom-in}
 .gallery a{display:block}
 .gallery,.cards{align-items:start}
-.cards a img,.services a svg{transition:transform .25s ease,box-shadow .25s ease}
+.cards a img,.services a .cutout{transition:transform .25s ease,box-shadow .25s ease}
 .cards a:hover img{transform:translateY(-4px);box-shadow:var(--shadow)}
-.services a:hover svg{transform:translateY(-4px)}
+.services a:hover .cutout{transform:translateY(-4px)}
 .cards a:has(small) small{display:block;margin-block-end:8px}
 .cards a h3{font-weight:660}
 .pagination .page-numbers{display:inline-flex;min-width:44px;height:44px;align-items:center;justify-content:center;border-radius:12px}
@@ -36,7 +36,7 @@ body .mast,body.admin-bar .mast{position:sticky;inset-block-start:var(--wp-admin
 .courseLine:nth-of-type(odd){background:#f6f9f7}
 .courseLine:hover{background:#eaf6f0}
 .courseLine h3{font-size:20px;font-weight:660;margin-bottom:8px}
-.courseLine strong,.courseLine svg,.courseDetail dd{color:var(--green)}
+.courseLine strong,.courseLine .more,.courseDetail dd{color:var(--green)}
 .courseLine span,.courseLine p{color:var(--muted);font-size:15px}
 .courseDetail{display:grid;grid-template-columns:320px minmax(0,1fr);gap:8%;align-items:start}
 .courseDetail aside{position:sticky;top:120px;padding:28px;box-shadow:var(--shadow);border-radius:20px}
@@ -102,7 +102,7 @@ body.woocommerce div.product .woocommerce-tabs ul.tabs li:before,body.woocommerc
  .expand{position:absolute;inset-inline-end:0;top:4px;width:44px;height:44px;display:grid;place-items:center}
  .expand:after{content:'';width:8px;height:8px;box-shadow:2px 2px currentColor;transform:rotate(45deg);transition:transform .2s}
  .expanded>.expand:after{transform:rotate(225deg)}
- .courseLine{grid-template-columns:1fr 2fr auto}.courseLine span{display:none}
+ .courseLine{grid-template-columns:1fr 2fr auto}.courseLine span:not(.more){display:none}
  .courseDetail{grid-template-columns:260px minmax(0,1fr);gap:6%}
 }
 @media(max-width:782px){
@@ -121,8 +121,8 @@ body.woocommerce div.product .woocommerce-tabs ul.tabs li:before,body.woocommerc
  .courseNav{gap:8px;margin-bottom:24px}
  .courseNav a{font-size:13px;padding:8px}
  .courseLine{grid-template-columns:1fr auto;gap:8px;padding:20px 16px}
- .courseLine div,.courseLine span{display:block;grid-column:1/-1}
- .courseLine svg{grid-area:1/2;width:22px}
+ .courseLine div,.courseLine span:not(.more){display:block;grid-column:1/-1}
+ .courseLine .more{grid-area:1/2;width:auto;white-space:nowrap;font-size:13px}
  .courseLine h3{font-size:18px}
  .courseDetail dd{margin-bottom:12px}
  .woocommerce :is(form.login,form.register,table.shop_table),.woocommerce-checkout .col2-set>.col-1{padding:16px}

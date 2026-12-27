@@ -1,10 +1,11 @@
 <?php get_header(); ?>
 <section class="hero">
-        <div class="intro wrap">
+        <div class="wrap frontispiece">
+        <div class="intro">
           <h1>
             انستیتو مغز <span>ایماژ</span>
           </h1>
-          <p>پژوهش، ارزیابی و درمان در حوزه سلامت مغز و روان</p>
+          <p>در ایماژ، با بررسی امواج مغزی و آزمون‌های شناختی، توجه، حافظه و یادگیری کودکان و بزرگسالان را ارزیابی می‌کنیم.</p>
           <div class="actions">
             <a class="btn" href="<?= esc_url(imazh_url(8)) ?>#request">
               <svg
@@ -24,36 +25,35 @@
             </a>
             <a class="more" href="<?= esc_url(imazh_url(26)) ?>">
               آشنایی با ایماژ
-              <svg
-                width="20"
-                height="20"
-                viewBox="0 0 20 20"
-                stroke="currentColor"
-                stroke-width="1.5"
-                fill="none"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M18 10H2m6-6-6 6 6 6" />
-              </svg>
             </a>
           </div>
         </div>
-        <figure class="waves">
- <canvas class="signal" aria-hidden="true"></canvas>
- <figcaption><span>نمایش ریتم‌های مغزی</span><div role="group" aria-label="انتخاب ریتم نمایشی">
- <?php foreach (['δ'=>'دلتا','θ'=>'تتا','α'=>'آلفا','β'=>'بتا'] as $symbol=>$label): ?>
- <button type="button" aria-pressed="<?= $symbol==='α'?'true':'false' ?>"><i aria-hidden="true"><?= $symbol ?></i><?= $label ?></button>
- <?php endforeach; ?></div></figcaption>
-</figure></section>
+        <?php $art=esc_url(get_template_directory_uri()); ?>
+        <img class="mind" src="<?= $art ?>/mind-1080.webp"
+             srcset="<?= $art ?>/mind-520.webp 520w, <?= $art ?>/mind-1080.webp 1080w"
+             sizes="(max-width: 740px) min(66vw, 300px), min(41vw, 560px)"
+             alt="" width="1080" height="1080" fetchpriority="high" loading="eager">
+    </div>
+</section>
 <?php get_template_part('journey'); ?>
-<section class="wrap block serviceBlock"><h2>خدمات ایماژ</h2><?php imazh_services(); ?></section>
-<section class="feature"><div class="wrap split"><div>
- <svg class="researchMark" viewBox="0 0 180 60" aria-hidden="true" fill="none" stroke="currentColor">
- <?php for ($i=0;$i<11;$i++): ?><path d="M0 30 Q32 <?= 6+$i*5 ?> 50 30 T90 30 Q108 <?= -20+$i*10 ?> 124 30 T180 30"/><?php endfor; ?>
- </svg><small>پژوهش در ایماژ</small><h2>پایگاه داده مغز کودکان ایرانی</h2></div>
- <div><p>داده‌های نوار مغزی و عملکرد شناختی ۱۰۰ کودک ۶ تا ۱۱ ساله برای پژوهشگران علوم اعصاب در دسترس است.</p>
- <a class="more" href="<?= esc_url(imazh_url(11)) ?>">دسترسی به داده‌ها</a></div></div></section>
+<section class="wrap block serviceBlock">
+    <div>
+        <h2>خدمات ایماژ</h2>
+        <a class="more" href="<?= esc_url(imazh_url(15)) ?>">کاتالوگ محصولات</a>
+    </div>
+    <?php imazh_services(); ?>
+</section>
+<section class="feature">
+    <div class="wrap split">
+        <div>
+            <small>پژوهش در ایماژ</small>
+            <h2>پایگاه داده مغز کودکان ایرانی</h2>
+            <p>داده‌های نوار مغزی و عملکرد شناختی ۱۰۰ کودک ۶ تا ۱۱ ساله برای پژوهشگران علوم اعصاب در دسترس است.</p>
+            <a class="more" href="<?= esc_url(imazh_url(11)) ?>">دسترسی به داده‌ها</a>
+        </div>
+        <img class="studyArt" src="<?= $art ?>/research-820.webp" width="820" height="820" loading="lazy" alt="">
+    </div>
+</section>
 <?php while(have_posts()): the_post(); the_content(); endwhile;
-foreach([61,60,59] as $slot) imazh_latest($slot,3);
+foreach([61,60,59] as $slot) imazh_latest($slot,$slot===59?4:3);
 get_footer();
