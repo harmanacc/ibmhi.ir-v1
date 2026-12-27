@@ -179,3 +179,77 @@ input[hidden] {
     font-size: 12px;
   }
 }
+.studio.login {
+  background: #073d34;
+}
+.login .brand {
+  justify-content: center;
+}
+.login h1 {
+  text-align: center;
+}
+.login .btn {
+  width: 100%;
+}
+.rail {
+  box-shadow: var(--shadow);
+}
+.rail button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-block: 12px;
+}
+.rail .selected {
+  background: #073d34;
+  color: white;
+}
+.rail .selected svg {
+  color: #beed89;
+}
+.workspace h1 {
+  font-weight: 800;
+  font-size: clamp(24px, 3vw, 40px);
+}
+.workspace .list {
+  padding: 12px;
+}
+.list small {
+  background: var(--paper);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+.list img {
+  width: 72px;
+  height: 64px;
+  border-radius: 12px;
+}
+.workspace .uploader {
+  background: #e3f2e9;
+  box-shadow: none;
+}
+@media (min-width: 961px) {
+  .rail {
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+  }
+  .rail button:last-child {
+    margin-top: auto;
+  }
+}
+@media (max-width: 600px) {
+  .rail button {
+    gap: 6px;
+  }
+  .rail .brand {
+    width: 100%;
+  }
+  .list img {
+    width: 46px;
+    height: 46px;
+  }
+  .list small {
+    font-size: 12px;
+  }
+}

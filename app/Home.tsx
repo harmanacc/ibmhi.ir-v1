@@ -1,3 +1,4 @@
+import Atlas from "./Atlas";
 import Journey from "./Journey";
 import Signal from "./Signal";
 import { sitePages } from "../lib/store";
@@ -37,6 +38,9 @@ export function Services() {
               ][i]
             }
           </p>
+          <span className="serviceArrow" aria-hidden>
+            ↖
+          </span>
         </a>
       ))}
     </div>
@@ -48,7 +52,9 @@ export function Cards({ items }: { items: Page[] }) {
       {items.map((p) => (
         <a key={p.slug} href={url(p)}>
           {p.images[0] && (
-            <img loading="lazy" src={p.images[0]} alt={p.alt || p.title} />
+            <figure>
+              <img loading="lazy" src={p.images[0]} alt={p.alt || p.title} />
+            </figure>
           )}
           <small>
             {p.tags[0]?.split("/")[1]?.replaceAll("-", " ")}　
@@ -70,10 +76,10 @@ export function Section({
   children: React.ReactNode;
 }) {
   return (
-    <section className="wrap block">
+    <section className={"wrap block edition issue" + index}>
       <div className="row">
         <h2>{title}</h2>
-        <a href={href(index)}>مشاهده همه</a>
+        <a href={href(index)}>مشاهده همه　←</a>
       </div>
       {children}
     </section>
@@ -127,38 +133,28 @@ export default function Home({ posts }: { posts: Page[] }) {
       </section>
       <Journey />
       <section className="wrap block serviceBlock">
-        <h2>خدمات ایماژ</h2>
+        <div>
+          <h2>خدمات ایماژ</h2>
+          <a className="more" href={href(15)}>
+            کاتالوگ محصولات　←
+          </a>
+        </div>
         <Services />
       </section>
       <section className="feature">
         <div className="wrap split">
           <div>
-            <svg
-              className="researchMark"
-              viewBox="0 0 180 60"
-              aria-hidden="true"
-              fill="none"
-              stroke="currentColor"
-            >
-              {Array.from({ length: 11 }, (_, i) => (
-                <path
-                  key={i}
-                  d={`M0 30 Q32 ${6 + i * 5} 50 30 T90 30 Q108 ${-20 + i * 10} 124 30 T180 30`}
-                />
-              ))}
-            </svg>
             <small>پژوهش در ایماژ</small>
             <h2>پایگاه داده مغز کودکان ایرانی</h2>
-          </div>
-          <div>
             <p>
               داده‌های نوار مغزی و عملکرد شناختی ۱۰۰ کودک ۶ تا ۱۱ ساله برای
               پژوهشگران علوم اعصاب در دسترس است.
             </p>
             <a className="more" href={href(11)}>
-              دسترسی به داده‌ها
+              دسترسی به داده‌ها　←
             </a>
           </div>
+          <Atlas />
         </div>
       </section>
       {[61, 60, 59]
@@ -168,7 +164,7 @@ export default function Home({ posts }: { posts: Page[] }) {
             <Cards
               items={posts
                 .filter((p) => p.tags.includes(pages[n].slug))
-                .slice(0, 3)}
+                .slice(0, n === 59 ? 4 : 3)}
             />
           </Section>
         ))}

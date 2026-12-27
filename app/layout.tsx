@@ -1,5 +1,6 @@
 import "@fontsource-variable/vazirmatn";
 import "./style.css";
+import "./design.css";
 import Header, { Brand } from "./Header";
 import { allPages, sitePages } from "../lib/store";
 import { nav, href, url } from "./content";

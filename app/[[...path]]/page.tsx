@@ -1,3 +1,4 @@
+import Gallery from "../Gallery";
 import { notFound, permanentRedirect } from "next/navigation";
 import { allPages, db, sitePages, roster } from "../../lib/store";
 import { href, url, fa, services, courses, type Page } from "../content";
@@ -175,10 +176,33 @@ function Content({ p, i, posts, all }: Awaited<ReturnType<typeof lookup>>) {
   const pages = sitePages();
   const byId = (n: number) =>
     all.find((x) => x.slug === pages[n].slug) ?? pages[n];
-  if ([2, 31, 63].includes(i) || ["category", "post_tag"].includes(p.kind))
+  if (i === 2)
+    return (
+      <div className="albums">
+        {posts
+          .filter((post) => post.images.length)
+          .map((post) => (
+            <a href={url(post)} key={post.slug}>
+              <figure>
+                {post.images.slice(0, 3).map((src, n) => (
+                  <img
+                    key={src + n}
+                    loading="lazy"
+                    src={src}
+                    alt={n === 0 ? post.alt || post.title : ""}
+                  />
+                ))}
+              </figure>
+              <small>{fa(post.images.length)} تصویر</small>
+              <h3>{post.title}</h3>
+            </a>
+          ))}
+      </div>
+    );
+  if ([31, 63].includes(i) || ["category", "post_tag"].includes(p.kind))
     return (
       <>
-        <div className="inline">
+        <div className="inline filters">
           {[31, 59, 60, 61, 11].map((n) => (
             <a className={n === i ? "active" : ""} key={n} href={href(n)}>
               {pages[n].title}
@@ -187,7 +211,7 @@ function Content({ p, i, posts, all }: Awaited<ReturnType<typeof lookup>>) {
         </div>
         <Cards
           items={
-            [2, 31, 63].includes(i)
+            [31, 63].includes(i)
               ? posts
               : posts.filter((x) => x.tags.includes(p.slug))
           }
@@ -236,7 +260,18 @@ function Content({ p, i, posts, all }: Awaited<ReturnType<typeof lookup>>) {
     >
       {article && (
         <>
-          <small>{fa(p.date.split(" ")[0])}</small>
+          <div className="byline">
+            <time>{fa(p.date.split(" ")[0])}</time>
+            <span>
+              {fa(
+                Math.max(
+                  1,
+                  Math.ceil(p.body.join(" ").split(/\s+/).length / 200),
+                ),
+              )}{" "}
+              دقیقه مطالعه
+            </span>
+          </div>
           {p.images[0] && (
             <img className="cover" alt={p.alt || p.title} src={p.images[0]} />
           )}
@@ -273,15 +308,7 @@ function Content({ p, i, posts, all }: Awaited<ReturnType<typeof lookup>>) {
           <a href="mailto:info@ibmhi.ir">info@ibmhi.ir</a>
         </p>
       )}
-      {!!photos.length && (
-        <div className="grid gallery">
-          {photos.map((img, j) => (
-            <a key={img} href={img}>
-              <img loading="lazy" src={img} alt={p.title + " " + fa(j + 1)} />
-            </a>
-          ))}
-        </div>
-      )}
+      {!!photos.length && <Gallery photos={photos} title={p.title} />}
       {services.includes(i) && (
         <div className="inline">
           <a href={href(8) + "#request"}>درخواست مشاوره</a>
@@ -370,16 +397,31 @@ export default async function Public(props: Props) {
         <Home posts={posts} />
       ) : (
         <div className="wrap page">
-          <div className="crumb">
-            <a href="/">خانه</a>
-            {p.kind === "post" && i !== 31 && (
-              <a href={href(31)}> / دانشنامه</a>
-            )}
-            {services.includes(i) && <a href={href(9)}> / خدمات</a>}
+          <div
+            className={p.kind === "post" && i !== 31 ? "mast story" : "mast"}
+          >
+            <svg viewBox="0 0 380 180" aria-hidden fill="none">
+              {Array.from({ length: 42 }, (_, j) => (
+                <path
+                  key={j}
+                  stroke={j < 12 ? "#98bf49" : "#008164"}
+                  opacity=".65"
+                  strokeWidth=".9"
+                  d={`M0 ${45 + j * 2.2} C72 ${220 - j * 6} 112 ${-62 + j * 7} 184 90 C246 ${232 - j * 7} ${270 + (i % 6) * 10} ${-46 + j * 6} 380 90`}
+                />
+              ))}
+            </svg>
+            <div className="crumb">
+              <a href="/">خانه</a>
+              {p.kind === "post" && i !== 31 && (
+                <a href={href(31)}> / دانشنامه</a>
+              )}
+              {services.includes(i) && <a href={href(9)}> / خدمات</a>}
+            </div>
+            <h1>
+              <bdi>{p.title}</bdi>
+            </h1>
           </div>
-          <h1>
-            <bdi>{p.title}</bdi>
-          </h1>
           <Content {...info} />
         </div>
       )}

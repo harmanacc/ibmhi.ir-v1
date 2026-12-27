@@ -30,6 +30,13 @@ type Props = {
   library: Asset[];
   categories: { name: string; value: string }[];
 };
+const marks = [
+  "M4 18l1-5L16 2l5 5-11 11-6 1zm9-13 5 5M3 22h18",
+  "M7 3h10l4 4v11H7zM3 7v15h13M12 9h4m-4 4h5",
+  "M3 4h18v16H3zM3 16l5-5 5 5 3-3 5 5M16 8a1 1 0 1 0 0 .1",
+  "M4 6h16l2 12H2zM3 13h5l2 2h4l2-2h5M9 3h6",
+  "M3 4h18v13H9l-5 4v-4H3zM8 9h8m-8 4h5",
+];
 const tabs = ["نوشته‌ها", "برگه‌ها", "رسانه‌ها", "درخواست‌ها", "دیدگاه‌ها"];
 const fmt = (s: string | number) =>
   String(s).replace(/\d/g, (n) => "۰۱۲۳۴۵۶۷۸۹"[+n]);
@@ -275,6 +282,19 @@ export default function Studio({ library, categories }: Props) {
               if (leave()) go(i);
             }}
           >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+              aria-hidden
+            >
+              <path d={marks[i]} />
+            </svg>
             {name}
           </button>
         ))}
